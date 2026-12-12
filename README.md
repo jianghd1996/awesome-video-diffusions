@@ -2,7 +2,7 @@
 
 A curated list of latest research papers, projects and resources related to Video Diffusion Models and Video Generation. Content is automatically updated daily.
 
-> Last Update: 2026-12-08 09:52:52
+> Last Update: 2026-12-12 13:43:20
 
 ## 📰 Latest Updates
 
@@ -23,22 +23,22 @@ A curated list of latest research papers, projects and resources related to Vide
 
 ## Categories
 
-- [3D-aware Video Generation](#3d-aware-video-generation) (15 papers) - Video generation with 3D awareness, multi-view consistency, and 4D content creation
-- [Applications](#applications) (47 papers) - Domain-specific applications of video diffusion models
-- [Architecture & Efficiency](#architecture-&-efficiency) (345 papers) - Architectural innovations (DiT, UNet), flow matching, and training/inference efficiency
-- [Audio & Multi-modal](#audio-&-multi-modal) (17 papers) - Audio-driven and multi-modal conditioned video generation
-- [Controllable Generation](#controllable-generation) (123 papers) - Controllable video generation with motion, camera, pose, or layout guidance
-- [Human & Character Animation](#human-&-character-animation) (13 papers) - Human-centric video generation including talking heads, dance, and character animation
-- [Image-to-Video Generation](#image-to-video-generation) (34 papers) - Methods for animating still images into videos
-- [Long Video Generation](#long-video-generation) (112 papers) - Generating temporally consistent long-form videos beyond short clips
+- [3D-aware Video Generation](#3d-aware-video-generation) (21 papers) - Video generation with 3D awareness, multi-view consistency, and 4D content creation
+- [Applications](#applications) (50 papers) - Domain-specific applications of video diffusion models
+- [Architecture & Efficiency](#architecture-&-efficiency) (352 papers) - Architectural innovations (DiT, UNet), flow matching, and training/inference efficiency
+- [Audio & Multi-modal](#audio-&-multi-modal) (18 papers) - Audio-driven and multi-modal conditioned video generation
+- [Controllable Generation](#controllable-generation) (126 papers) - Controllable video generation with motion, camera, pose, or layout guidance
+- [Human & Character Animation](#human-&-character-animation) (14 papers) - Human-centric video generation including talking heads, dance, and character animation
+- [Image-to-Video Generation](#image-to-video-generation) (40 papers) - Methods for animating still images into videos
+- [Long Video Generation](#long-video-generation) (108 papers) - Generating temporally consistent long-form videos beyond short clips
 - [Personalization & Customization](#personalization-&-customization) (50 papers) - Personalized video generation with custom subjects, identities, or styles
-- [Physical Understanding](#physical-understanding) (130 papers) - Physics-aware video generation and dynamics modeling
-- [Surveys & Benchmarks](#surveys-&-benchmarks) (238 papers) - Survey papers, benchmarks, and evaluation metrics for video generation
-- [Text-to-Video Generation](#text-to-video-generation) (49 papers) - Foundation models and methods for generating videos from text prompts
+- [Physical Understanding](#physical-understanding) (136 papers) - Physics-aware video generation and dynamics modeling
+- [Surveys & Benchmarks](#surveys-&-benchmarks) (232 papers) - Survey papers, benchmarks, and evaluation metrics for video generation
+- [Text-to-Video Generation](#text-to-video-generation) (46 papers) - Foundation models and methods for generating videos from text prompts
 - [Video Editing](#video-editing) (20 papers) - Diffusion-based video editing, style transfer, and manipulation
 - [Video Inpainting & Completion](#video-inpainting-&-completion) (7 papers) - Video inpainting, completion, outpainting, and temporal prediction
-- [Video Super-Resolution & Enhancement](#video-super-resolution-&-enhancement) (86 papers) - Video quality improvement, upscaling, restoration, and frame interpolation
-- [World Models & Simulation](#world-models-&-simulation) (137 papers) - Video generation as world simulators and interactive environment generation
+- [Video Super-Resolution & Enhancement](#video-super-resolution-&-enhancement) (79 papers) - Video quality improvement, upscaling, restoration, and frame interpolation
+- [World Models & Simulation](#world-models-&-simulation) (141 papers) - Video generation as world simulators and interactive environment generation
 
 
 
@@ -58,149 +58,165 @@ A curated list of latest research papers, projects and resources related to Vide
 
 ### 3D-aware Video Generation
 
+- **[DONK: Multiplayer World Models with Generative World State](https://arxiv.org/abs/2612.17162v1)**  
+  Authors: Guian Fang, Dongyue Lu, Shengju Qian, Xin Wang, Mike Zheng Shou  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17162v1.pdf)  
+  Keywords: multi-view video, physical, dynamics, video generation, world model, distillation, dit  
+- **[DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071v1)**  
+  Authors: Tianyi Yang, Chenjin Wang, Zexuan Wen, Tiangang Luo, Tianle Chen, Zihan Zhou, Jun Gao, Wenzheng Chen  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17071v1.pdf)  
+  Keywords: benchmark, multi-view video, evaluation, layout, video generation, world model, controllable, simulation, interactive  
+- **[Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision](https://arxiv.org/abs/2612.16999v1)**  
+  Authors: Ahmed Bourouis, Savas Ozkan, Alaa Eddine Mazouz, Andrea Maracani, Van-Tam Nguyen, Mete Ozay  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16999v1.pdf)  
+  Keywords: benchmark, video diffusion, evaluation, diffusion transformer, novel view, efficient, dit  
+- **[Self-Supervised Camera-Controllable World Models with Latent Transform Attention](https://arxiv.org/abs/2612.15909v1)**  
+  Authors: Youngjoon Jeong, Hyunwoo Ryu, Jinwoo Kim, Thomas W. Mitchel, Floor Eijkelboom, Gihoon Kim, Takeru Miyato, Vincent Sitzmann, Taesup Kim  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15909v1.pdf)  
+  Keywords: diffusion model, video diffusion, sound, novel view, world model, controllable, dit  
+- **[Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos](https://arxiv.org/abs/2612.14568v1)**  
+  Authors: Jingrui Ye, Ziqi Zhang, Linjie Guan, Zhongang Qi, Lixin Gao, Kanzhi Wu, Wei Li, Yuhuan Xie, Yuzhi Huang, Chao Wang, Ronggang Wang, Yujiu Yang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14568v1.pdf)  
+  Keywords: efficient, benchmark, novel view, video generation  
+- **[Atlas: Autoregressive View Synthesis from Reconstruction to Generation](https://arxiv.org/abs/2612.12474v1)**  
+  Authors: Atlas Team, Keunhong Park, Justin Johnson, Ben Mildenhall, Panini Bhamidipati, Jason Bunk, Minhao Chen, Zeyi Chen, Jen-Hao Cheng, Karan Desai, Mohamed El Banani, Raghav Garg, Nikunj Gupta, Winnie Lin, Baqiao Liu, Bailey Miller, Eryn Qian, Katja Schwarz, Gowthami Somepalli, Chris Wendler, Chao-Yuan Wu, Chongjie Ye, Hao Zhang, Bingbing Zhuang, Daniel Chao, Mukesh Hira, Yi Hua, Eunjae Kim, Neilson Koerner-Safrata, Oscar Lorentzon, Anushka Sagar, Joned Sarwar, Madhumitha Sivaraj, Vibhaa Sivaraman, Andreas Sundquist, Zach Teed, David Tian, Jos van der Westhuizen, Yunhua Zhang, Yufeng Zhou, Martin Casado, Bardienus Duisterhof, Sheldon Lewis, Alexander Mcneilly, David Pantera, Li Fei-Fei  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.12474v1.pdf)  
+  Keywords: diffusion model, benchmark, novel view, autoregressive, dit  
 - **[UniWAVE: Unifying World as Video for Embodied Intelligence](https://arxiv.org/abs/2612.11656v1)**  
   Authors: Yikun Miao, Hongrui Yin, Zhiming Liu, Teng Xi, Xiaoyi Pang, Quanxin Shou, Ziyu Wang, Bohai Gu, Haodong Wang, Guoxin Zhang, Pengfei Wan, Song Guo  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11656v1.pdf)  
-  Keywords: multi-view video, action-conditioned, dit, world model, video generation, architecture, physical, efficient, dynamics  
+  Keywords: multi-view video, physical, dynamics, video generation, world model, efficient, action-conditioned, architecture, dit  
 - **[SMORE: Scene Modeling Regularization for Zero-Shot Video Restoration](https://arxiv.org/abs/2612.06916v1)**  
   Authors: Yujin Ham, Abhinau K. Venkataramanan, Hamid R. Sheikh, Seok-Jun Lee  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06916v1.pdf)  
-  Keywords: novel view, super-resolution, image-to-video, video enhancement, video restoration, temporal consistency, benchmark  
-- **[Diffusion-Based View Synthesis Revisited](https://arxiv.org/abs/2612.06207v1)**  
+  Keywords: benchmark, video restoration, super-resolution, novel view, video enhancement, image-to-video, temporal consistency  
+- **[Diffusion-Based View Synthesis Revisited](https://arxiv.org/abs/2612.06207v2)**  
   Authors: Jian Zhang, Bangya Liu, Nuo Chen, Hao Wang, Sisong Bei, Xinyu Gong, Gordon Wetzstein, Yipeng Wang, Zhiwen Fan  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06207v1.pdf)  
-  Keywords: diffusion model, novel view, dit, video diffusion, camera control, architecture, trajectory, benchmark  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06207v2.pdf)  
+  Keywords: video diffusion, benchmark, trajectory, camera control, novel view, architecture, dit, diffusion model  
 - **[GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis](https://arxiv.org/abs/2612.03356v1)**  
   Authors: Minjun Kang, Inkyu Shin, Myungchul Kim, Seungho Han, In So Kweon, Kuk-Jin Yoon  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03356v1.pdf)  
   Keywords: video diffusion, novel view, benchmark, dit  
-- **[WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image](https://arxiv.org/abs/2612.00969v2)**  
-  Authors: Lifu Wei, Songhe Wang, Shixun Huang, Siyuan Chen, Heng Zhang, Weijia Zeng, Caoliwen Wang, Yuyang Wang, Kwang Moo Yi, Chuang Gan, Bo Dong, Xiao Cui, Chao Liu, David J. Miller, Peter Yichen Chen  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.00969v2.pdf)  
-  Keywords: novel view, simulation, physical simulation, video generation, physical, controllable, physics, dynamics  
-- **[GenOne: Generate Once, Render Multiple Views for Multi-Camera Driving Video Generation](https://arxiv.org/abs/2611.41524v1)**  
-  Authors: Tianyu Liu, Kunming Luo, Weitao Xiong, Yingshuang Zou, Jiahao Lu, Jiayi Xu, Zekai Gu, Haiping Wang, Wei Wu, Maosheng Ye, Tongyi Cao, Yuan Liu, Ping Tan  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.41524v1.pdf)  
-  Keywords: multi-view video, dit, world model, video generation, efficient  
-- **[RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation](https://arxiv.org/abs/2611.36418v3)**  
-  Authors: Yifan Luo, Xin Wu, Xiancong Ren, Chenhui Deng, Huimin Ma, Jianxin Sun, Yifan Sun, Qinfan Zhang, Han Dong, Jin Xu, Zhiheng Liu, Chen Sun, Yong Dai, Bing Su, Xiaozhu Ju  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.36418v3.pdf)  
-  Keywords: multi-view video, simulation, dit, video generation, trajectory, layout, physics, dynamics  
-- **[EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data](https://arxiv.org/abs/2611.35934v2)**  
-  Authors: Hongwei Fan, Xinyu Wang, Chenbo Xin, Yuxuan Yao, Chengwei Zhang, Yuxing Long, Jiafeng Xu, Xiaoqi Li, Hao Dong  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.35934v2.pdf)  
-  Keywords: multi-view video, video generation, physical, dit  
-- **[VivaWorld: Long-Horizon Video World Model With Compositional 3D Priors](https://arxiv.org/abs/2611.33591v1)**  
-  Authors: Ying Jiang, Donglai Xiang, Anita Hu, Masha Shugrina  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.33591v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://research.nvidia.com/labs/sil/projects/vivaworld)  
-  Keywords: novel view, world model, video generation, camera control, physical, interactive, controllable, long video  
-- **[NRG-Twins: Pixel-Level Ground Truth for Rigidity Violations in Generated Videos](https://arxiv.org/abs/2611.32431v1)**  
-  Authors: Chenrui Fan, Qiyang Hu, Luca Scharr, Paolo Favaro  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.32431v1.pdf)  
-  Keywords: benchmark, 3d consistent, dit  
 
 ### Applications
 
+- **[Boosting Driving World Models with LiDAR Supervision](https://arxiv.org/abs/2612.17126v1)**  
+  Authors: Stéphane Eilles-Chan Way, Nicolas Sereyjol-Garros, Renaud Marlet, Nermin Samet, Victor Besnier  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17126v1.pdf) | [![GitHub](https://img.shields.io/github/stars/stephecw/JoLI?style=social)](https://github.com/stephecw/JoLI)  
+  Keywords: trajectory, video generation, world model, autonomous driving, architecture, dit  
+- **[Investigating the Usage of Auxiliary Information for Video Frame Reconstruction with Diffusion Models](https://arxiv.org/abs/2612.16924v1)**  
+  Authors: Stelio Bompai, Stavros Bouras, Konstantinos Tserpes  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16924v1.pdf)  
+  Keywords: diffusion model, trajectory, film, image-to-video, dit  
+- **[Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance](https://arxiv.org/abs/2612.16177v1)**  
+  Authors: Edoardo Fazzari, Nicola Messina, Alberto Vignola, Luca Morgantini, Fabrizio Falchi, Simone Crivellaro, Cesare Stefanini  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16177v1.pdf)  
+  Keywords: video-to-video, medical, efficient, education  
+- **[Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast](https://arxiv.org/abs/2612.15464v1)**  
+  Authors: Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu, Jun Myeong Choi, Rushikesh Zawar, Roni Sengupta, Xue Bai  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15464v1.pdf)  
+  Keywords: image animation, film, dit  
+- **[RobotDLSS: Sim-to-Real Rendering from Reference Images](https://arxiv.org/abs/2612.14021v1)**  
+  Authors: Xinyu Zhang, Tobias Jülg, Naman Shah, Max Argus, Jason Lee, Winson Han, Sumeet Batra, Rohun Tripathi, Jiafei Duan, Dieter Fox  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14021v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://allenai.github.io/RobotDLSS)  
+  Keywords: robotics, simulation, evaluation, dit  
+- **[Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](https://arxiv.org/abs/2612.13678v1)**  
+  Authors: Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13678v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://program2video.github.io)  
+  Keywords: identity, benchmark, video diffusion, diffusion transformer, layout, video generation, physics, controllable, creative, interactive, dit  
+- **[TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation](https://arxiv.org/abs/2612.13194v1)**  
+  Authors: Wangze Xu, Yifan Zhan, Yifei Liu, Junfeng Lyu, Xingye Hu, Imari Sato, Zhihang Zhong  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13194v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://visionary-laboratory.github.io/TokenBrush)  
+  Keywords: identity, video editing, style, avatar, film, dit  
+- **[ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation](https://arxiv.org/abs/2612.13049v1)**  
+  Authors: Xingyue Wang, Jiun Tian Hoe, Ping Hu, Yap-Peng Tan  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13049v1.pdf)  
+  Keywords: video diffusion, layout, robotics, video generation, world model, dit  
 - **[GVF: XYT 3D Gaussian Video Field for Generic Video Representation and Real-Time Rendering](https://arxiv.org/abs/2612.11094v1)**  
   Authors: Xuyang Tang, Keyu Chen, Yuxiang Sun  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11094v1.pdf)  
-  Keywords: efficient, video synthesis, dit, film  
+  Keywords: efficient, film, video synthesis, dit  
 - **[LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](https://arxiv.org/abs/2612.11071v1)**  
   Authors: Xiaofeng Mao, Peijia Lin, Shaohao Rui, Yibo Zhang, Ruiyu Yan, Weijie Ma  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11071v1.pdf)  
-  Keywords: diffusion model, diffusion transformer, dit, film, distillation, interactive, long-form, t2v, streaming  
-- **[EVFGen: Enhancing E-commerce Visual Effects in Video Generation via Reinforcement Learning](https://arxiv.org/abs/2612.10496v1)**  
-  Authors: Run Ling, Jing Wang, Jian Lu, Ao Ma, Ke Cao, Wei Feng, Zhanjie Zhang, Hao Wang, Jinghe Hu, Guibing Guo  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10496v1.pdf)  
-  Keywords: creative, video generation, identity, dit  
-- **[CultureLens: Steerable Human-AI Video Storytelling with Cultural Transcreation Strategies](https://arxiv.org/abs/2612.08975v1)**  
-  Authors: Xiangze Meng, Hua Xuan Qin, Rui Yu, Xinyue Wang, Anyi Rao, Pan Hui  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08975v1.pdf)  
-  Keywords: interactive, text-to-video, video generation, creative  
-- **[TASC: Trajectory-Aware Spatiotemporally Coherent Scene Evolution in Plan-Conditioned Driving World Models](https://arxiv.org/abs/2612.08782v1)**  
-  Authors: Tao An, Shuaiyan Liu, Wensheng Jin, Tao Xie, Lijun Zhao, Ruifeng Li  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08782v1.pdf) | [![GitHub](https://img.shields.io/github/stars/Dovisya/TASC?style=social)](https://github.com/Dovisya/TASC)  
-  Keywords: autonomous driving, dit, video diffusion, video generation, world model, latent video, trajectory, controllable  
-- **[Beyond Pixels: Grounding Video World Models with State-Centric Information](https://arxiv.org/abs/2612.07837v1)**  
-  Authors: Alyx Liao, Vaclav Volhejn, Amelie Royer  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07837v1.pdf)  
-  Keywords: autonomous driving, simulation, world model, interactive, physics, robotics, text-to-video  
-- **[PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association](https://arxiv.org/abs/2612.06674v1)**  
-  Authors: Chi-Shiang Gau, Konstantinos D. Polyzos, Amirhosein Javadi, Tara Javidi  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06674v1.pdf)  
-  Keywords: diffusion model, autonomous driving, dit, video diffusion, physics  
-- **[Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223v2)**  
-  Authors: Andy Zeyi Liu, Haoran Sun, Yagiz Devre, Lukas Kuhn, Michael Li, Lucas Maes, Lucas Baker, Randall Balestriero, John Sous  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06223v2.pdf)  
-  Keywords: efficient, robotics, architecture, dit  
-- **[PRProducer: Automated Video Creation with a Human-Like Creative Workflow](https://arxiv.org/abs/2612.05608v1)**  
-  Authors: Tingshu Mou, Jiayu Li, Xincheng Shuai, Wei Cheng, Yixiao Fang, Xianfang Zeng, Yuchen Zhang, Yiying Yang, Tiehua Zhang, Gang Yu, Xingjun Ma  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05608v1.pdf)  
-  Keywords: creative, dit, video generation, style, advertising  
-- **[Beyond Text Scripts: MMScript for Evidence-Grounded Video-to-Multimodal-Script Generation](https://arxiv.org/abs/2612.04244v1)**  
-  Authors: Yujiao Shen, Yitian Hu, Linfan Dai  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04244v1.pdf)  
-  Keywords: dit, film, video generation, identity, benchmark  
+  Keywords: diffusion model, diffusion transformer, long-form, streaming, film, distillation, interactive, dit, t2v  
 
 ### Architecture & Efficiency
 
-*Showing the latest 50 out of 345 papers*
+*Showing the latest 50 out of 352 papers*
 
-- **[Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation](https://arxiv.org/abs/2612.11706v1)**  
-  Authors: Zixiang Zhao, Yanfei Gong, Hyojun Go, Ping Liu, Konrad Schindler  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11706v1.pdf)  
-  Keywords: denoising, world model, video generation, physical, trajectory, efficient, physics, dynamics  
-- **[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](https://arxiv.org/abs/2612.11702v1)**  
-  Authors: Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11702v1.pdf)  
-  Keywords: dit, video diffusion, world model, interactive, multi-modal, benchmark  
-- **[Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps](https://arxiv.org/abs/2612.11698v1)**  
-  Authors: Chih-Hao Lin, Jin Huang, Haoxiang Li, Shenlong Wang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11698v1.pdf)  
-  Keywords: diffusion transformer, dit  
-- **[WorldBind: Explicit Correspondence Makes 4D Composition Easy](https://arxiv.org/abs/2612.11686v1)**  
-  Authors: Jiahan Zhang, Shaoteng Liu, Tianyu Wang, Chongjian Ge, Soo Ye Kim, Yijun Li, Yuqian Zhou, Zhifei Zhang, Haodong Li, Zhe Lin, Anand Bhattad  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11686v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://worldbind.github.io)  
-  Keywords: dit  
-- **[UniWAVE: Unifying World as Video for Embodied Intelligence](https://arxiv.org/abs/2612.11656v1)**  
-  Authors: Yikun Miao, Hongrui Yin, Zhiming Liu, Teng Xi, Xiaoyi Pang, Quanxin Shou, Ziyu Wang, Bohai Gu, Haodong Wang, Guoxin Zhang, Pengfei Wan, Song Guo  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11656v1.pdf)  
-  Keywords: multi-view video, action-conditioned, dit, world model, video generation, architecture, physical, efficient, dynamics  
-- **[Inference-Time Self-Aligned Drift for Few-Step Flow Matching](https://arxiv.org/abs/2612.11580v1)**  
-  Authors: Shigui Li, Jian Xu, Wei Chen, Junmei Yang, Fei Wang, Daiguo Zhou, Delu Zeng  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11580v1.pdf)  
-  Keywords: evaluation, dit, flow matching, video generation, temporal consistency, efficient  
-- **[AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation](https://arxiv.org/abs/2612.11383v1)**  
-  Authors: Jiahao Tian, Qingsong Xie, Zhifeng Li, Chi Zhang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11383v1.pdf)  
-  Keywords: diffusion transformer, dit, video diffusion, video generation, acceleration  
-- **[VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures](https://arxiv.org/abs/2612.11319v1)**  
-  Authors: Yihan Su, Yuhao Quan, Xiaoyu Xiao, Haoran Zhang, Xubo Yang, Tao Huang, Wei Li  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11319v1.pdf)  
-  Keywords: simulation, evaluation, physical simulation, dit, video generation, world model, physical, physics-aware, benchmark, physics, dynamics  
-- **[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222v1)**  
-  Authors: Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11222v1.pdf)  
-  Keywords: world model, simulation, video generation, dit  
-- **[GVF: XYT 3D Gaussian Video Field for Generic Video Representation and Real-Time Rendering](https://arxiv.org/abs/2612.11094v1)**  
-  Authors: Xuyang Tang, Keyu Chen, Yuxiang Sun  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11094v1.pdf)  
-  Keywords: efficient, video synthesis, dit, film  
+- **[SoPhy: Physically Plausible Video Generation via Self-Distillation](https://arxiv.org/abs/2612.17344v1)**  
+  Authors: Md Haider Zama, David Romero, Salman Khan, Ivan Laptev, Fabio Pizzati  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17344v1.pdf)  
+  Keywords: diffusion model, video diffusion, physical, video generation, distillation, frame interpolation, dit  
+- **[Agentic Video Motion Editing with Point Tracks](https://arxiv.org/abs/2612.17336v1)**  
+  Authors: Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng, Yao-Chih Lee, Jia-Bin Huang, Yu-Lun Liu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17336v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://agentic-video-motion-editing.github.io)  
+  Keywords: physical, video generation, video-to-video, text-driven video, dit  
+- **[DONK: Multiplayer World Models with Generative World State](https://arxiv.org/abs/2612.17162v1)**  
+  Authors: Guian Fang, Dongyue Lu, Shengju Qian, Xin Wang, Mike Zheng Shou  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17162v1.pdf)  
+  Keywords: multi-view video, physical, dynamics, video generation, world model, distillation, dit  
+- **[Boosting Driving World Models with LiDAR Supervision](https://arxiv.org/abs/2612.17126v1)**  
+  Authors: Stéphane Eilles-Chan Way, Nicolas Sereyjol-Garros, Renaud Marlet, Nermin Samet, Victor Besnier  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17126v1.pdf) | [![GitHub](https://img.shields.io/github/stars/stephecw/JoLI?style=social)](https://github.com/stephecw/JoLI)  
+  Keywords: trajectory, video generation, world model, autonomous driving, architecture, dit  
+- **[Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision](https://arxiv.org/abs/2612.16999v1)**  
+  Authors: Ahmed Bourouis, Savas Ozkan, Alaa Eddine Mazouz, Andrea Maracani, Van-Tam Nguyen, Mete Ozay  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16999v1.pdf)  
+  Keywords: benchmark, video diffusion, evaluation, diffusion transformer, novel view, efficient, dit  
+- **[PersistentMem: Continual 3D Memory for Long-Horizon Video World Models](https://arxiv.org/abs/2612.16990v1)**  
+  Authors: Jiaxing Yu, Dongyang Ren, Yishuo Xu, Xiaoyu Zhan, Dongjie Fu, Xiaohong Zhang, Yuanqi Li, Jie Guo, Yanwen Guo  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16990v1.pdf)  
+  Keywords: world model, interactive, video generation, dit  
+- **[Investigating the Usage of Auxiliary Information for Video Frame Reconstruction with Diffusion Models](https://arxiv.org/abs/2612.16924v1)**  
+  Authors: Stelio Bompai, Stavros Bouras, Konstantinos Tserpes  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16924v1.pdf)  
+  Keywords: diffusion model, trajectory, film, image-to-video, dit  
+- **[Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera](https://arxiv.org/abs/2612.16863v1)**  
+  Authors: Ahmed Bourouis, Savas Ozkan, Sinan Mutlu, Yi-Zhe Song, Mete Ozay  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16863v1.pdf)  
+  Keywords: benchmark, video diffusion, diffusion transformer, trajectory, camera control, video generation, image-to-video, dit, diffusion model  
+- **[Planopolis: From a Single Layout to a Realistic 3D Urban World](https://arxiv.org/abs/2612.16851v1)**  
+  Authors: Sangoh Kim, Jinhyeok Choi, Soojong Jeon, Youngjin Shin, Yoonchan Kim, Namwoo Kim, Donghyun Yoon, Yoonjin Yoon, Seungryong Kim  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16851v1.pdf)  
+  Keywords: layout, video diffusion, dit  
+- **[Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction](https://arxiv.org/abs/2612.16728v1)**  
+  Authors: Adarsh Kappiyath, Xiatian Zhu, Lu Yin  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16728v1.pdf)  
+  Keywords: architecture  
 
 ### Audio & Multi-modal
 
+- **[AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model](https://arxiv.org/abs/2612.16135v1)**  
+  Authors: Sichen Zhu, Leslie Famularo, Andrea Fanelli  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16135v1.pdf)  
+  Keywords: music video, evaluation, sound, distillation  
+- **[Self-Supervised Camera-Controllable World Models with Latent Transform Attention](https://arxiv.org/abs/2612.15909v1)**  
+  Authors: Youngjoon Jeong, Hyunwoo Ryu, Jinwoo Kim, Thomas W. Mitchel, Floor Eijkelboom, Gihoon Kim, Takeru Miyato, Vincent Sitzmann, Taesup Kim  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15909v1.pdf)  
+  Keywords: diffusion model, video diffusion, sound, novel view, world model, controllable, dit  
+- **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631v1)**  
+  Authors: Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15631v1.pdf) | [![GitHub](https://img.shields.io/github/stars/QwenLM/Qwen-SVG?style=social)](https://github.com/QwenLM/Qwen-SVG)  
+  Keywords: efficient, sound  
+- **[Motion Tubes: Spatiotemporal Control for Steering Speech-driven Human Video](https://arxiv.org/abs/2612.15258v1)**  
+  Authors: Yifang Pan, Rishabh Dabral, Karan Singh, Christian Theobalt  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15258v1.pdf)  
+  Keywords: speech-driven, evaluation, trajectory, dit  
 - **[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](https://arxiv.org/abs/2612.11702v1)**  
   Authors: Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11702v1.pdf)  
-  Keywords: dit, video diffusion, world model, interactive, multi-modal, benchmark  
+  Keywords: video diffusion, benchmark, multi-modal, world model, interactive, dit  
 - **[UniScene: A Unified Generative Scene Model for Jointly Predicting Appearance, Geometry, and Semantics from Sparse Views](https://arxiv.org/abs/2612.10796v1)**  
   Authors: Tingjun Li, He Guan, Yuxi Wang, Guoqiang Zhong, Zhaoxiang Zhang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10796v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://tingtingpius.github.io/Uniscene)  
-  Keywords: video diffusion, multi-modal, dit, diffusion transformer  
+  Keywords: video diffusion, multi-modal, diffusion transformer, dit  
 - **[D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing](https://arxiv.org/abs/2612.08696v1)**  
   Authors: Haijie Yang, indi Bao, Hongliang Zhang, Yu Zheng, Dongfang Wang, Jian Bi, Fuji Yang, Yixuan Dong  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08696v1.pdf)  
-  Keywords: dit, video generation, talking head, identity, speech-driven  
+  Keywords: identity, speech-driven, video generation, talking head, dit  
 - **[ICE: One Input Corrector for Many Frozen Models Across Unseen Domains](https://arxiv.org/abs/2612.05649v1)**  
   Authors: Xintao Pang, Wei Li, Sihan Huang, Ting Qiu, Luyi Han, Yue Sun, Cheng Lu, Aaron Fenster, Chan-Tong Lam, Tao Tan  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05649v1.pdf)  
@@ -208,79 +224,79 @@ A curated list of latest research papers, projects and resources related to Vide
 - **[SparkStreamer: A unified acceleration framework for streaming audio-visual generation](https://arxiv.org/abs/2612.04263v1)**  
   Authors: Yuxi Liu, Zhengyang Huang, Haiming Sun, Shikun Ruan, Tengxu Sun, Tianle Liu, Baole Ai, Ang Wang, Haoyu Li, Jiamang Wang, Lin Qu, Yixiang Cai, Zekun Zhang, Kun Yuan  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04263v1.pdf)  
-  Keywords: diffusion model, dit, denoising, video generation, trajectory, sound, streaming, acceleration  
+  Keywords: diffusion model, sound, trajectory, video generation, streaming, acceleration, dit, denoising  
 - **[MoBack: End-to-End Video Background Replacement with Versatile Guidance](https://arxiv.org/abs/2612.03507v1)**  
   Authors: Dingbao Shao, Bojun Xiong, Shuai Huang, Jiawei Lu, Jun Liang, Ying Tai, Yunlong Feng, Zili Yi, Jing Li  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03507v1.pdf)  
-  Keywords: diffusion transformer, evaluation, dit, film, video diffusion, multi-modal, benchmark, video editing, text-to-video  
-- **[KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation](https://arxiv.org/abs/2612.03219v1)**  
-  Authors: Yu Zhang, Yuwang Wang, Zhiping Qiu, Jianhua Tao, Honglei Guo, Tao Yu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03219v1.pdf)  
-  Keywords: audio-driven, dit, denoising, video generation, avatar, body motion, benchmark  
-- **[GRAVITY: Physically Grounded Audio-Visual Object Removal](https://arxiv.org/abs/2612.00215v1)**  
-  Authors: Zijun Cui, Weiguo Pian, Kai Wang, Saksham Singh Kushwaha, Sayan Nag, Qi Chen, Kuldeep Kulkarni, Yapeng Tian  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.00215v1.pdf)  
-  Keywords: diffusion model, simulation, dit, video diffusion, world model, physical, sound  
-- **[Decoupled Adaptation, Joint Alteration: Instruction-Guided Audio-Video Editing Made Simple](https://arxiv.org/abs/2611.41728v1)**  
-  Authors: Yujia Hu, Songhua Liu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.41728v1.pdf) | [![GitHub](https://img.shields.io/github/stars/YujiaHu1109/DAJA?style=social)](https://github.com/YujiaHu1109/DAJA)  
-  Keywords: video editing, video generation, dit, sound  
-- **[SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation](https://arxiv.org/abs/2611.37711v1)**  
-  Authors: Junsong Chen, Shuchen Xue, Yitong Li, Jincheng Yu, Haopeng Li, Haozhe Liu, Jingyu Xin, Daquan Zhou, Ping Luo, Song Han, Enze Xie  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.37711v1.pdf)  
-  Keywords: efficient, video generation, sound, distillation  
+  Keywords: benchmark, video diffusion, evaluation, diffusion transformer, text-to-video, video editing, multi-modal, film, dit  
 
 ### Controllable Generation
 
-*Showing the latest 50 out of 123 papers*
+*Showing the latest 50 out of 126 papers*
 
-- **[Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation](https://arxiv.org/abs/2612.11706v1)**  
-  Authors: Zixiang Zhao, Yanfei Gong, Hyojun Go, Ping Liu, Konrad Schindler  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11706v1.pdf)  
-  Keywords: denoising, world model, video generation, physical, trajectory, efficient, physics, dynamics  
-- **[Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation](https://arxiv.org/abs/2612.10531v1)**  
-  Authors: Ruoliu Yang, Baiang Li, Xin Lin, Wei Xiong, Felix Heide  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10531v1.pdf)  
-  Keywords: image-to-video, video generation, physical, trajectory, i2v, physics  
-- **[Source Motion Forcing for Trajectory-Consistent Causal Video Generation](https://arxiv.org/abs/2612.10325v1)**  
-  Authors: Kai Wu, Lesi Wei, Xinji Tan, Shuning Jia, Jiabo Zhan, Hao Yu, Chun Yuan  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10325v1.pdf)  
-  Keywords: evaluation, dit, flow matching, video diffusion, denoising, video generation, world model, trajectory, distillation, streaming, autoregressive  
-- **[Learning to Intervene: Execution-Grounded Policies for Counterfactual Traffic Video Editing](https://arxiv.org/abs/2612.10094v1)**  
-  Authors: Yu Jiang, Xiangyu Li, Yunpeng Bai, Zhaomiao Guo, Qixing Huang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10094v1.pdf)  
-  Keywords: diffusion model, evaluation, dit, video diffusion, video synthesis, trajectory, video editing  
-- **[MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation](https://arxiv.org/abs/2612.10066v1)**  
-  Authors: Agneet Chatterjee, Chitta Baral, Yezhou Yang, Radomír Měch, Kevin Blackburn-Matzen, Matheus Gadelha, Oindrila Saha  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10066v1.pdf)  
-  Keywords: motion control, dit, video generation, trajectory, controllable, identity  
-- **[CamPrompt: Camera-Controlled Video-to-Video Generation from Text Prompt](https://arxiv.org/abs/2612.09374v1)**  
-  Authors: Xinhao Liu, Kan Chen, Yuan Zhong, Pengchong Jin, Yan Xu, Zhuoyuan Chen, Ting Yu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09374v1.pdf)  
-  Keywords: dit, video generation, camera control, trajectory, video-to-video  
-- **[Different Students, Different Physics: Teacher-Student Comparisons on Physics-IQ Verified](https://arxiv.org/abs/2612.09119v1)**  
-  Authors: Raghav Kachroo  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09119v1.pdf)  
-  Keywords: evaluation, image-to-video, physics, physical, distillation, benchmark, i2v, layout  
-- **[TASC: Trajectory-Aware Spatiotemporally Coherent Scene Evolution in Plan-Conditioned Driving World Models](https://arxiv.org/abs/2612.08782v1)**  
-  Authors: Tao An, Shuaiyan Liu, Wensheng Jin, Tao Xie, Lijun Zhao, Ruifeng Li  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08782v1.pdf) | [![GitHub](https://img.shields.io/github/stars/Dovisya/TASC?style=social)](https://github.com/Dovisya/TASC)  
-  Keywords: autonomous driving, dit, video diffusion, video generation, world model, latent video, trajectory, controllable  
-- **[CODaC: Controlling Objects, Dynamics and Cameras in Video Generation](https://arxiv.org/abs/2612.08504v1)**  
-  Authors: Mukund Varma T, Alex Trevithick, Liyuan Zhu, Shalini De Mello, Ravi Ramamoorthi  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08504v1.pdf)  
-  Keywords: dit, dynamics, video generation, trajectory  
-- **[Fail to See or Fail to Reason? Probing VLMs on Driving VQA with Tool-Derived Scene Text](https://arxiv.org/abs/2612.08390v1)**  
-  Authors: Jie Zhu, Xingpeng Sun, Yibo Yang, Xin Li, Wenbin He, Xiaoming Liu, Liu Ren  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08390v1.pdf)  
-  Keywords: layout, controllable, dit  
+- **[Boosting Driving World Models with LiDAR Supervision](https://arxiv.org/abs/2612.17126v1)**  
+  Authors: Stéphane Eilles-Chan Way, Nicolas Sereyjol-Garros, Renaud Marlet, Nermin Samet, Victor Besnier  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17126v1.pdf) | [![GitHub](https://img.shields.io/github/stars/stephecw/JoLI?style=social)](https://github.com/stephecw/JoLI)  
+  Keywords: trajectory, video generation, world model, autonomous driving, architecture, dit  
+- **[DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071v1)**  
+  Authors: Tianyi Yang, Chenjin Wang, Zexuan Wen, Tiangang Luo, Tianle Chen, Zihan Zhou, Jun Gao, Wenzheng Chen  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17071v1.pdf)  
+  Keywords: benchmark, multi-view video, evaluation, layout, video generation, world model, controllable, simulation, interactive  
+- **[Investigating the Usage of Auxiliary Information for Video Frame Reconstruction with Diffusion Models](https://arxiv.org/abs/2612.16924v1)**  
+  Authors: Stelio Bompai, Stavros Bouras, Konstantinos Tserpes  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16924v1.pdf)  
+  Keywords: diffusion model, trajectory, film, image-to-video, dit  
+- **[Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera](https://arxiv.org/abs/2612.16863v1)**  
+  Authors: Ahmed Bourouis, Savas Ozkan, Sinan Mutlu, Yi-Zhe Song, Mete Ozay  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16863v1.pdf)  
+  Keywords: benchmark, video diffusion, diffusion transformer, trajectory, camera control, video generation, image-to-video, dit, diffusion model  
+- **[Planopolis: From a Single Layout to a Realistic 3D Urban World](https://arxiv.org/abs/2612.16851v1)**  
+  Authors: Sangoh Kim, Jinhyeok Choi, Soojong Jeon, Youngjin Shin, Yoonchan Kim, Namwoo Kim, Donghyun Yoon, Yoonjin Yoon, Seungryong Kim  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16851v1.pdf)  
+  Keywords: layout, video diffusion, dit  
+- **[Do Motion Representations Actually Capture Motion?](https://arxiv.org/abs/2612.16199v1)**  
+  Authors: Rajeev Goel, Utkarsh Nath, Utkrisht Nath, Shrinu Kushagra, Pavan K. Turaga, Tejaswi Gowda  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16199v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://freemotion-video.github.io)  
+  Keywords: identity, camera control, dynamics, trajectory  
+- **[Self-Supervised Camera-Controllable World Models with Latent Transform Attention](https://arxiv.org/abs/2612.15909v1)**  
+  Authors: Youngjoon Jeong, Hyunwoo Ryu, Jinwoo Kim, Thomas W. Mitchel, Floor Eijkelboom, Gihoon Kim, Takeru Miyato, Vincent Sitzmann, Taesup Kim  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15909v1.pdf)  
+  Keywords: diffusion model, video diffusion, sound, novel view, world model, controllable, dit  
+- **[EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation](https://arxiv.org/abs/2612.15791v1)**  
+  Authors: Bikram Boote, Ozgur Kara, Junho Kim, James M Rehg  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15791v1.pdf)  
+  Keywords: video diffusion, video generation, trajectory  
+- **[Motion Tubes: Spatiotemporal Control for Steering Speech-driven Human Video](https://arxiv.org/abs/2612.15258v1)**  
+  Authors: Yifang Pan, Rishabh Dabral, Karan Singh, Christian Theobalt  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15258v1.pdf)  
+  Keywords: speech-driven, evaluation, trajectory, dit  
+- **[RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing](https://arxiv.org/abs/2612.15158v1)**  
+  Authors: Taiquan Chen, Chunshi Wang, Yawei Luo  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15158v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://ubinaroy.tech/RePhase-Forcing)  
+  Keywords: identity, video diffusion, long video, layout, dynamics, video generation, autoregressive, dit, denoising  
 
 ### Human & Character Animation
 
+- **[Casual Exo2Ego: From Third-Person Recordings to First-Person Videos](https://arxiv.org/abs/2612.16424v1)**  
+  Authors: Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16424v1.pdf)  
+  Keywords: human motion, evaluation, dit  
+- **[Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models](https://arxiv.org/abs/2612.13701v1)**  
+  Authors: Byungjun Kim, Hyunsoo Cha, Shengze Wang, Alex Trevithick, Shalini De Mello, Hanbyul Joo  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13701v1.pdf)  
+  Keywords: evaluation, video generation, world model, body motion, dit  
+- **[TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation](https://arxiv.org/abs/2612.13194v1)**  
+  Authors: Wangze Xu, Yifan Zhan, Yifei Liu, Junfeng Lyu, Xingye Hu, Imari Sato, Zhihang Zhong  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13194v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://visionary-laboratory.github.io/TokenBrush)  
+  Keywords: identity, video editing, style, avatar, film, dit  
+- **[MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling](https://arxiv.org/abs/2612.13011v1)**  
+  Authors: Henglei Lv, Bailin Deng, Xiaoqiang Liu, Yan Zhou, Pengfei Wan, Lin Gao  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13011v1.pdf)  
+  Keywords: trajectory, dynamics, video generation, world model, body motion, dit  
 - **[D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing](https://arxiv.org/abs/2612.08696v1)**  
   Authors: Haijie Yang, indi Bao, Hongliang Zhang, Yu Zheng, Dongfang Wang, Jian Bi, Fuji Yang, Yixuan Dong  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08696v1.pdf)  
-  Keywords: dit, video generation, talking head, identity, speech-driven  
+  Keywords: identity, speech-driven, video generation, talking head, dit  
 - **[RoomActor: Metric Human Motion from a Single Photograph and a Sentence](https://arxiv.org/abs/2612.08348v1)**  
   Authors: Jingong Chen, Sanghyeon Jun, Yunhao Cheng, Vikas Dhiman, Peiyu Li, Kwanghee Won  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08348v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://jingong-chen.github.io/RoomActor)  
@@ -288,369 +304,353 @@ A curated list of latest research papers, projects and resources related to Vide
 - **[InterPlay: Bridging Physical Simulation and Flexible Video Generation](https://arxiv.org/abs/2612.05419v1)**  
   Authors: León Begiristain, Adam Kortylewski  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05419v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://genintel.github.io/InterPlay)  
-  Keywords: simulation, physical simulation, dit, image-to-video, video generation, physical, human motion, benchmark, i2v, physics, dynamics  
+  Keywords: benchmark, physical, human motion, video generation, dynamics, physics, physical simulation, image-to-video, i2v, simulation, dit  
 - **[AfterMath: Predicting 3D World Motion from Human and Robot Actions](https://arxiv.org/abs/2612.04328v1)**  
   Authors: Suyu Ye, Yash Jangir, Tianmin Shu, Homanga Bharadhwaj  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04328v1.pdf)  
-  Keywords: evaluation, action-conditioned, dit, video diffusion, denoising, physical, trajectory, benchmark, acceleration, gesture, dynamics  
+  Keywords: gesture, video diffusion, benchmark, evaluation, trajectory, physical, dynamics, action-conditioned, acceleration, dit, denoising  
 - **[KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation](https://arxiv.org/abs/2612.03219v1)**  
   Authors: Yu Zhang, Yuwang Wang, Zhiping Qiu, Jianhua Tao, Honglei Guo, Tao Yu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03219v1.pdf)  
-  Keywords: audio-driven, dit, denoising, video generation, avatar, body motion, benchmark  
+  Keywords: audio-driven, benchmark, video generation, avatar, dit, body motion, denoising  
 - **[RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos](https://arxiv.org/abs/2612.03019v1)**  
   Authors: Jiayi Wu, Hadi Alzayer, Botao He, Zihao He, Cornelia Fermuller, Jia-Bin Huang, Furong Huang, Ruoshi Liu, Yiannis Aloimonos  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03019v1.pdf)  
-  Keywords: dit, video diffusion, world model, trajectory, body motion  
-- **[LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies](https://arxiv.org/abs/2611.34940v1)**  
-  Authors: Yipengjing Sun, Chenyang Wang, Boyao Zhou, Jiapeng Zhu, Ka Leong Cheng, Shengping Zhang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.34940v1.pdf)  
-  Keywords: motion control, dit, video diffusion, physical, distillation, avatar, controllable, streaming, dynamics, autoregressive  
-- **[CoSMo: A Compact Spectral Space of Body Motion in Video](https://arxiv.org/abs/2611.33296v1)**  
-  Authors: Maham Tanveer, Hao Zhang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.33296v1.pdf)  
-  Keywords: image-to-video, body motion, dit  
-- **[AURA: AUdio-dRiven streaming Avatar](https://arxiv.org/abs/2611.26540v1)**  
-  Authors: Nathaniel Cohen, Nicolas Dufour, Amélie Royer, Alasdair Newson, Patrick Pérez  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.26540v1.pdf)  
-  Keywords: diffusion model, audio-driven, simulation, video diffusion, denoising, distillation, avatar, interactive, streaming, benchmark  
-- **[VisualTalk-Bench: Evaluating Question-Driven Avatar-Led Video Explanations](https://arxiv.org/abs/2611.25444v1)**  
-  Authors: Xin Zhang, Tujie Xu, Zhiyi Chen, Xiaodong Zhang, Sicheng Yang, Minglei Li  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.25444v1.pdf)  
-  Keywords: evaluation, video generation, avatar, education, benchmark, gesture  
+  Keywords: video diffusion, trajectory, world model, body motion, dit  
 
 ### Image-to-Video Generation
 
-- **[Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation](https://arxiv.org/abs/2612.10531v1)**  
+- **[Investigating the Usage of Auxiliary Information for Video Frame Reconstruction with Diffusion Models](https://arxiv.org/abs/2612.16924v1)**  
+  Authors: Stelio Bompai, Stavros Bouras, Konstantinos Tserpes  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16924v1.pdf)  
+  Keywords: diffusion model, trajectory, film, image-to-video, dit  
+- **[Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera](https://arxiv.org/abs/2612.16863v1)**  
+  Authors: Ahmed Bourouis, Savas Ozkan, Sinan Mutlu, Yi-Zhe Song, Mete Ozay  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16863v1.pdf)  
+  Keywords: benchmark, video diffusion, diffusion transformer, trajectory, camera control, video generation, image-to-video, dit, diffusion model  
+- **[Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance](https://arxiv.org/abs/2612.16660v1)**  
+  Authors: Jaehyun Lee, Nojun Kwak  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16660v1.pdf)  
+  Keywords: temporal consistency, image-to-video, video generation, i2v  
+- **[WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors](https://arxiv.org/abs/2612.16406v1)**  
+  Authors: Zeyi Zheng, Xinyang Li, Peng Wang, Yan-Pei Cao, Ran Yi  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16406v1.pdf)  
+  Keywords: diffusion model, video diffusion, distillation, i2v, dit, t2v  
+- **[Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast](https://arxiv.org/abs/2612.15464v1)**  
+  Authors: Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu, Jun Myeong Choi, Rushikesh Zawar, Roni Sengupta, Xue Bai  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15464v1.pdf)  
+  Keywords: image animation, film, dit  
+- **[Object Anchor:Scaling Instance-Centric Generative Video Rendering](https://arxiv.org/abs/2612.14777v1)**  
+  Authors: Liujia Ma, Yiming Hao, Jiewen Xiao, Yuantao Chen, Mutian Xu, Xiaoguang Han  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14777v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://genuxtech.com/research/object-anchor)  
+  Keywords: identity, evaluation, physical, video generation, i2v, motion control, dit  
+- **[FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation](https://arxiv.org/abs/2612.13637v1)**  
+  Authors: Donggang Li, Yifan Zhou, Peiyuan Zhang, Mingxin Liu, Xuanyi Zhou, Qibing Ren, Xue Yang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13637v1.pdf)  
+  Keywords: benchmark, evaluation, physical, video generation, image-to-video, i2v, temporal consistency  
+- **[Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3](https://arxiv.org/abs/2612.13358v1)**  
+  Authors: Zhonghao Dai, Yunfeng Wu, Songhua Liu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13358v1.pdf)  
+  Keywords: diffusion transformer, text-to-video, video editing, layout, video generation, streaming, video-to-video, image-to-video, dit, denoising  
+- **[Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation](https://arxiv.org/abs/2612.10531v2)**  
   Authors: Ruoliu Yang, Baiang Li, Xin Lin, Wei Xiong, Felix Heide  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10531v1.pdf)  
-  Keywords: image-to-video, video generation, physical, trajectory, i2v, physics  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10531v2.pdf)  
+  Keywords: trajectory, physical, video generation, physics, image-to-video, i2v  
 - **[Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](https://arxiv.org/abs/2612.09747v1)**  
   Authors: Xuan Lu, Haohang Huang, Qiang Li, Weixiong Lin, Anhao Zhao, Junlong Tong, Yuxuan Zhang, Rui Meng, Xiaoyu Shen  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09747v1.pdf) | [![GitHub](https://img.shields.io/github/stars/EIT-NLP/Omni2Vec?style=social)](https://github.com/EIT-NLP/Omni2Vec)  
-  Keywords: i2v, evaluation, distillation  
-- **[TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets](https://arxiv.org/abs/2612.09221v1)**  
-  Authors: Hossein Entezari Zarch, Lingyi Liu, Binh Tang, Baolin Li, Shaojing Li, Murali Annavaram  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09221v1.pdf)  
-  Keywords: diffusion transformer, evaluation, dit, video diffusion, image-to-video, video generation, long video, text-to-video  
-- **[Different Students, Different Physics: Teacher-Student Comparisons on Physics-IQ Verified](https://arxiv.org/abs/2612.09119v1)**  
-  Authors: Raghav Kachroo  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09119v1.pdf)  
-  Keywords: evaluation, image-to-video, physics, physical, distillation, benchmark, i2v, layout  
-- **[SMORE: Scene Modeling Regularization for Zero-Shot Video Restoration](https://arxiv.org/abs/2612.06916v1)**  
-  Authors: Yujin Ham, Abhinau K. Venkataramanan, Hamid R. Sheikh, Seok-Jun Lee  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06916v1.pdf)  
-  Keywords: novel view, super-resolution, image-to-video, video enhancement, video restoration, temporal consistency, benchmark  
-- **[SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios](https://arxiv.org/abs/2612.06567v1)**  
-  Authors: Yang Chen, Yicheng Zhu, Tianmu Zhao, Fan Zuo, Zhenning Li, Tao Li, Zilin Bian  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06567v1.pdf)  
-  Keywords: simulation, evaluation, dit, image-to-video, world model, physical, benchmark  
-- **[LayersAsFrames: Image Layer Decomposition as Video Generation](https://arxiv.org/abs/2612.06004v1)**  
-  Authors: Raghudeep Gadde, Manushree Vasu, Varun Jampani, Deepti Ghadiyaram  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06004v1.pdf)  
-  Keywords: diffusion model, dit, image-to-video, video generation, i2v  
-- **[Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation](https://arxiv.org/abs/2612.05475v1)**  
-  Authors: Yu-Feng Chen, Wei-Han Chen, Chun-Shien Lu, Jun-Cheng Chen  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05475v1.pdf)  
-  Keywords: image-to-video, video generation, i2v, dit  
-- **[InterPlay: Bridging Physical Simulation and Flexible Video Generation](https://arxiv.org/abs/2612.05419v1)**  
-  Authors: León Begiristain, Adam Kortylewski  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05419v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://genintel.github.io/InterPlay)  
-  Keywords: simulation, physical simulation, dit, image-to-video, video generation, physical, human motion, benchmark, i2v, physics, dynamics  
-- **[CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion](https://arxiv.org/abs/2612.05037v1)**  
-  Authors: Houze Zhu, Yuan Zhang, Tao Huang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05037v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://atsusawa.github.io/CoLE)  
-  Keywords: dit, video diffusion, denoising, trajectory, t2v, acceleration, i2v  
+  Keywords: distillation, evaluation, i2v  
 
 ### Long Video Generation
 
-*Showing the latest 50 out of 112 papers*
+*Showing the latest 50 out of 108 papers*
 
-- **[Inference-Time Self-Aligned Drift for Few-Step Flow Matching](https://arxiv.org/abs/2612.11580v1)**  
-  Authors: Shigui Li, Jian Xu, Wei Chen, Junmei Yang, Fei Wang, Daiguo Zhou, Delu Zeng  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11580v1.pdf)  
-  Keywords: evaluation, dit, flow matching, video generation, temporal consistency, efficient  
-- **[LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](https://arxiv.org/abs/2612.11071v1)**  
-  Authors: Xiaofeng Mao, Peijia Lin, Shaohao Rui, Yibo Zhang, Ruiyu Yan, Weijie Ma  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11071v1.pdf)  
-  Keywords: diffusion model, diffusion transformer, dit, film, distillation, interactive, long-form, t2v, streaming  
-- **[StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration](https://arxiv.org/abs/2612.10628v1)**  
-  Authors: Runguo Li, Zhixuan Liang, Xuhan Sheng, Hongye Yang, Dezhen Lu, Chuangqi Li, Fei Shen, Chuang Yang, Xiaoshuai Hao, Li Zhang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10628v1.pdf)  
-  Keywords: dit, video diffusion, video generation, distillation, acceleration, autoregressive  
-- **[Source Motion Forcing for Trajectory-Consistent Causal Video Generation](https://arxiv.org/abs/2612.10325v1)**  
-  Authors: Kai Wu, Lesi Wei, Xinji Tan, Shuning Jia, Jiabo Zhan, Hao Yu, Chun Yuan  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10325v1.pdf)  
-  Keywords: evaluation, dit, flow matching, video diffusion, denoising, video generation, world model, trajectory, distillation, streaming, autoregressive  
-- **[Temporally Rotated Contrast Guidance for Text-to-Video Diffusion Models](https://arxiv.org/abs/2612.10182v1)**  
-  Authors: Dongze Wu, Litong Liu, Hongyu Xue, Jing Qi, Xuanzhou Chen  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10182v1.pdf)  
-  Keywords: diffusion model, dit, video diffusion, denoising, temporal consistency, text-to-video  
-- **[Global Time, Local Blocks: Generating Minute-Long Videos from Action Schedules](https://arxiv.org/abs/2612.10133v1)**  
-  Authors: Yang Chen, Chengsong Qu, Runting Li, Xuemei Zhou, Teng Long, Vincent Tao Hu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10133v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://vibe-hust.github.io/timeweave_page)  
-  Keywords: identity, long video, dit  
-- **[Upshot: Measuring and Repairing Action Consequences in Game World Models](https://arxiv.org/abs/2612.09260v1)**  
-  Authors: Xi He, Feiyu Du, Yapeng Tian  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09260v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://xh-xihe.github.io/upshot)  
-  Keywords: diffusion model, video diffusion, world model, latent video, autoregressive  
-- **[TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets](https://arxiv.org/abs/2612.09221v1)**  
-  Authors: Hossein Entezari Zarch, Lingyi Liu, Binh Tang, Baolin Li, Shaojing Li, Murali Annavaram  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09221v1.pdf)  
-  Keywords: diffusion transformer, evaluation, dit, video diffusion, image-to-video, video generation, long video, text-to-video  
-- **[Agent-Controlled Visual Memory for Video Generation](https://arxiv.org/abs/2612.09161v1)**  
-  Authors: Sungheon Jeong, Ryozo Masukawa, Sanggeon Yun, Mohsen Imani  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09161v1.pdf)  
-  Keywords: video generation, identity, long video, dit  
-- **[Draw Once, Tell the Story: Multi-Shot Video Generation from a Single Character Sketch](https://arxiv.org/abs/2612.09101v1)**  
-  Authors: Arkaprabha Basu, Chaitat Utintu, Yi-Zhe Song  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09101v1.pdf)  
-  Keywords: benchmark, video generation, identity, temporal consistency  
+- **[Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance](https://arxiv.org/abs/2612.16660v1)**  
+  Authors: Jaehyun Lee, Nojun Kwak  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16660v1.pdf)  
+  Keywords: temporal consistency, image-to-video, video generation, i2v  
+- **[SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation](https://arxiv.org/abs/2612.15740v1)**  
+  Authors: Bowen Lin, Zhenghui Guo, Fanjiang Ye, Boyuan Zhang, Sheng Di, Chengming Zhang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15740v1.pdf) | [![GitHub](https://img.shields.io/github/stars/linbowen0719-beep/SuBitKV?style=social)](https://github.com/linbowen0719-beep/SuBitKV)  
+  Keywords: video generation, dit, autoregressive  
+- **[RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing](https://arxiv.org/abs/2612.15158v1)**  
+  Authors: Taiquan Chen, Chunshi Wang, Yawei Luo  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15158v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://ubinaroy.tech/RePhase-Forcing)  
+  Keywords: identity, video diffusion, long video, layout, dynamics, video generation, autoregressive, dit, denoising  
+- **[Reference Forcing: Multi-Round Interactive Streaming Video Generation with Visual References](https://arxiv.org/abs/2612.15059v1)**  
+  Authors: Minghao Yang, Zechen Bai, Hao Jiang, Guorui Song, Kangjie Chen, Dake Zhong, Luyuan Zhang, Feice Huang, Zihan Gao, Guoxin Zhang, Alex Jinpeng Wang, Haoqian Wang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15059v1.pdf)  
+  Keywords: identity, benchmark, video generation, streaming, interactive, dit  
+- **[From Local Scores to Local Laws: Limits and Guarantees of Temporal Locality in Video Diffusion](https://arxiv.org/abs/2612.14941v1)**  
+  Authors: Junwei Su, Xingyu Xia, Shan Wu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14941v1.pdf)  
+  Keywords: video diffusion, denoising, dit, autoregressive  
+- **[DipMem: Hour-Scale Narrative Video Generation via Text-Guided Retrieval of Diversity-Preserving Memory](https://arxiv.org/abs/2612.14514v1)**  
+  Authors: Qixin Hu, Youngrae Kim, Hong-En Chen, C. -C. Jay Kuo  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14514v1.pdf)  
+  Keywords: video diffusion, video generation, autoregressive  
+- **[FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation](https://arxiv.org/abs/2612.13637v1)**  
+  Authors: Donggang Li, Yifan Zhou, Peiyuan Zhang, Mingxin Liu, Xuanyi Zhou, Qibing Ren, Xue Yang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13637v1.pdf)  
+  Keywords: benchmark, evaluation, physical, video generation, image-to-video, i2v, temporal consistency  
+- **[Improving Hybrid Attention for Efficient Autoregressive Video Generation](https://arxiv.org/abs/2612.13428v1)**  
+  Authors: Liuzhou Zhang, Disen Lan, Harold Haodong Chen, Yuanlei Wang, Jingwen Wu, Kexu Cheng, Zhenhao Zhang, Haoqin Hong, Xinye Li, Harry Yang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13428v1.pdf)  
+  Keywords: efficient, distillation, video generation, autoregressive  
+- **[Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3](https://arxiv.org/abs/2612.13358v1)**  
+  Authors: Zhonghao Dai, Yunfeng Wu, Songhua Liu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13358v1.pdf)  
+  Keywords: diffusion transformer, text-to-video, video editing, layout, video generation, streaming, video-to-video, image-to-video, dit, denoising  
+- **[Atlas: Autoregressive View Synthesis from Reconstruction to Generation](https://arxiv.org/abs/2612.12474v1)**  
+  Authors: Atlas Team, Keunhong Park, Justin Johnson, Ben Mildenhall, Panini Bhamidipati, Jason Bunk, Minhao Chen, Zeyi Chen, Jen-Hao Cheng, Karan Desai, Mohamed El Banani, Raghav Garg, Nikunj Gupta, Winnie Lin, Baqiao Liu, Bailey Miller, Eryn Qian, Katja Schwarz, Gowthami Somepalli, Chris Wendler, Chao-Yuan Wu, Chongjie Ye, Hao Zhang, Bingbing Zhuang, Daniel Chao, Mukesh Hira, Yi Hua, Eunjae Kim, Neilson Koerner-Safrata, Oscar Lorentzon, Anushka Sagar, Joned Sarwar, Madhumitha Sivaraj, Vibhaa Sivaraman, Andreas Sundquist, Zach Teed, David Tian, Jos van der Westhuizen, Yunhua Zhang, Yufeng Zhou, Martin Casado, Bardienus Duisterhof, Sheldon Lewis, Alexander Mcneilly, David Pantera, Li Fei-Fei  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.12474v1.pdf)  
+  Keywords: diffusion model, benchmark, novel view, autoregressive, dit  
 
 ### Personalization & Customization
 
-- **[EVFGen: Enhancing E-commerce Visual Effects in Video Generation via Reinforcement Learning](https://arxiv.org/abs/2612.10496v1)**  
-  Authors: Run Ling, Jing Wang, Jian Lu, Ao Ma, Ke Cao, Wei Feng, Zhanjie Zhang, Hao Wang, Jinghe Hu, Guibing Guo  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10496v1.pdf)  
-  Keywords: creative, video generation, identity, dit  
-- **[Global Time, Local Blocks: Generating Minute-Long Videos from Action Schedules](https://arxiv.org/abs/2612.10133v1)**  
-  Authors: Yang Chen, Chengsong Qu, Runting Li, Xuemei Zhou, Teng Long, Vincent Tao Hu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10133v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://vibe-hust.github.io/timeweave_page)  
-  Keywords: identity, long video, dit  
-- **[MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation](https://arxiv.org/abs/2612.10066v1)**  
-  Authors: Agneet Chatterjee, Chitta Baral, Yezhou Yang, Radomír Měch, Kevin Blackburn-Matzen, Matheus Gadelha, Oindrila Saha  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10066v1.pdf)  
-  Keywords: motion control, dit, video generation, trajectory, controllable, identity  
-- **[Beyond People and Vehicles: Generalizable Video Re-Identification of Everyday Objects](https://arxiv.org/abs/2612.09282v1)**  
-  Authors: Susim Roy, Nikhil Kumar Jangamreddy, Vishal M. Patel  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09282v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://susimroy.github.io/PAIReD-website)  
-  Keywords: benchmark, identity  
-- **[Agent-Controlled Visual Memory for Video Generation](https://arxiv.org/abs/2612.09161v1)**  
-  Authors: Sungheon Jeong, Ryozo Masukawa, Sanggeon Yun, Mohsen Imani  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09161v1.pdf)  
-  Keywords: video generation, identity, long video, dit  
-- **[Draw Once, Tell the Story: Multi-Shot Video Generation from a Single Character Sketch](https://arxiv.org/abs/2612.09101v1)**  
-  Authors: Arkaprabha Basu, Chaitat Utintu, Yi-Zhe Song  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09101v1.pdf)  
-  Keywords: benchmark, video generation, identity, temporal consistency  
-- **[D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing](https://arxiv.org/abs/2612.08696v1)**  
-  Authors: Haijie Yang, indi Bao, Hongliang Zhang, Yu Zheng, Dongfang Wang, Jian Bi, Fuji Yang, Yixuan Dong  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08696v1.pdf)  
-  Keywords: dit, video generation, talking head, identity, speech-driven  
-- **[World-P$^3$: Plan, Place, and Prompt for Entity-Consistent World Video Generation](https://arxiv.org/abs/2612.08479v1)**  
-  Authors: Zaiwang Gu, Yingzhi Xia, Yanyu Xu, Jun Cheng  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08479v1.pdf)  
-  Keywords: simulation, world model, video generation, interactive, identity  
-- **[OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry](https://arxiv.org/abs/2612.06925v1)**  
-  Authors: Jiayi Wu, Zhimin Chen, Rui Zhao, Florian Schiffers, Xinjie Li, Zhenyu Liao, Yezhou Yang, Vimal Bhat  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06925v1.pdf)  
-  Keywords: diffusion model, video diffusion, denoising, camera control, video generation, video synthesis, identity  
-- **[Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation](https://arxiv.org/abs/2612.05610v2)**  
-  Authors: Roy Velich, Gal Yona, Noam Rotstein, Daniel Cremers, Thomas Dagès, Hila Chefer, Ron Kimmel  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05610v2.pdf)  
-  Keywords: benchmark, video generation, identity  
+- **[Do Motion Representations Actually Capture Motion?](https://arxiv.org/abs/2612.16199v1)**  
+  Authors: Rajeev Goel, Utkarsh Nath, Utkrisht Nath, Shrinu Kushagra, Pavan K. Turaga, Tejaswi Gowda  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16199v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://freemotion-video.github.io)  
+  Keywords: identity, camera control, dynamics, trajectory  
+- **[RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing](https://arxiv.org/abs/2612.15158v1)**  
+  Authors: Taiquan Chen, Chunshi Wang, Yawei Luo  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15158v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://ubinaroy.tech/RePhase-Forcing)  
+  Keywords: identity, video diffusion, long video, layout, dynamics, video generation, autoregressive, dit, denoising  
+- **[Reference Forcing: Multi-Round Interactive Streaming Video Generation with Visual References](https://arxiv.org/abs/2612.15059v1)**  
+  Authors: Minghao Yang, Zechen Bai, Hao Jiang, Guorui Song, Kangjie Chen, Dake Zhong, Luyuan Zhang, Feice Huang, Zihan Gao, Guoxin Zhang, Alex Jinpeng Wang, Haoqian Wang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15059v1.pdf)  
+  Keywords: identity, benchmark, video generation, streaming, interactive, dit  
+- **[Object Anchor:Scaling Instance-Centric Generative Video Rendering](https://arxiv.org/abs/2612.14777v1)**  
+  Authors: Liujia Ma, Yiming Hao, Jiewen Xiao, Yuantao Chen, Mutian Xu, Xiaoguang Han  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14777v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://genuxtech.com/research/object-anchor)  
+  Keywords: identity, evaluation, physical, video generation, i2v, motion control, dit  
+- **[DeSMo: Unlocking the Potential of Image Data for Video DiTs via Decoupling Subject-Motion](https://arxiv.org/abs/2612.14313v1)**  
+  Authors: Jie Qin, Yiming Hao, Jiayi Zhu, Zhongjin Luo, Xiaoguang Han  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14313v1.pdf)  
+  Keywords: identity, dynamics, video synthesis, motion control, dit  
+- **[Out of Nowhere: Geometry-Grounded, Training-Free Insertion of Vulnerable Road Users for Stress-Testing Driving Models](https://arxiv.org/abs/2612.14180v1)**  
+  Authors: Nima Sedaghat  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14180v1.pdf)  
+  Keywords: diffusion model, video diffusion, benchmark, trajectory, style, dit  
+- **[ANIMACT: What Breaks When Characters Meet? A Capability Taxonomy for Multi-Reference Animated Video Generation](https://arxiv.org/abs/2612.13992v1)**  
+  Authors: Shweta Bhardwaj, Ankit Khedia, Rachana Yalla, Navaneeth Bodla, Tianyi Zhou, Tom Goldstein  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13992v1.pdf)  
+  Keywords: identity, benchmark, evaluation, physical, video generation, dit  
+- **[Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](https://arxiv.org/abs/2612.13678v1)**  
+  Authors: Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13678v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://program2video.github.io)  
+  Keywords: identity, benchmark, video diffusion, diffusion transformer, layout, video generation, physics, controllable, creative, interactive, dit  
+- **[TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation](https://arxiv.org/abs/2612.13194v1)**  
+  Authors: Wangze Xu, Yifan Zhan, Yifei Liu, Junfeng Lyu, Xingye Hu, Imari Sato, Zhihang Zhong  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13194v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://visionary-laboratory.github.io/TokenBrush)  
+  Keywords: identity, video editing, style, avatar, film, dit  
+- **[Evaluating and Optimizing Scene Constraints in Video Generation](https://arxiv.org/abs/2612.13012v1)**  
+  Authors: Wenhao Che, Bolun Chu, Haolang Lu, Guoshun Nan, Junning Liu, Yuanlong Yu, Jialin Zhuang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13012v1.pdf)  
+  Keywords: identity, benchmark, evaluation, text-to-video, dynamics, video generation, dit  
 
 ### Physical Understanding
 
-*Showing the latest 50 out of 130 papers*
+*Showing the latest 50 out of 136 papers*
 
-- **[Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation](https://arxiv.org/abs/2612.11706v1)**  
-  Authors: Zixiang Zhao, Yanfei Gong, Hyojun Go, Ping Liu, Konrad Schindler  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11706v1.pdf)  
-  Keywords: denoising, world model, video generation, physical, trajectory, efficient, physics, dynamics  
-- **[UniWAVE: Unifying World as Video for Embodied Intelligence](https://arxiv.org/abs/2612.11656v1)**  
-  Authors: Yikun Miao, Hongrui Yin, Zhiming Liu, Teng Xi, Xiaoyi Pang, Quanxin Shou, Ziyu Wang, Bohai Gu, Haodong Wang, Guoxin Zhang, Pengfei Wan, Song Guo  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11656v1.pdf)  
-  Keywords: multi-view video, action-conditioned, dit, world model, video generation, architecture, physical, efficient, dynamics  
-- **[VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416v1)**  
-  Authors: Tiancheng Zhao, Peng Liu, Yibo Ma, Chunxin Fang, Kyusong Lee  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11416v1.pdf)  
-  Keywords: benchmark, evaluation, physical  
-- **[VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures](https://arxiv.org/abs/2612.11319v1)**  
-  Authors: Yihan Su, Yuhao Quan, Xiaoyu Xiao, Haoran Zhang, Xubo Yang, Tao Huang, Wei Li  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11319v1.pdf)  
-  Keywords: simulation, evaluation, physical simulation, dit, video generation, world model, physical, physics-aware, benchmark, physics, dynamics  
-- **[ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies](https://arxiv.org/abs/2612.10888v1)**  
-  Authors: Yuanhong Zheng  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10888v1.pdf)  
-  Keywords: video editing, physical, dit  
-- **[Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation](https://arxiv.org/abs/2612.10531v1)**  
-  Authors: Ruoliu Yang, Baiang Li, Xin Lin, Wei Xiong, Felix Heide  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10531v1.pdf)  
-  Keywords: image-to-video, video generation, physical, trajectory, i2v, physics  
-- **[MXI-PhysICL: Adapting Robotic Manipulation to Unseen Physics from Routine Interactions](https://arxiv.org/abs/2612.10457v1)**  
-  Authors: Shihao Zhou, Feng Yan, Jialong Peng, Rongji Li, Lin Ma, Chao Yang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10457v1.pdf)  
-  Keywords: diffusion transformer, flow matching, video diffusion, physical, physics  
-- **[Evaluating Physics Evolution Ability of World Models: Benchmark, Criteria, and Rectification](https://arxiv.org/abs/2612.10183v1)**  
-  Authors: Liming Wan, Lisheng Wen, Lei Zhang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10183v1.pdf)  
-  Keywords: dit, video generation, world model, physical, benchmark, physics  
-- **[Different Students, Different Physics: Teacher-Student Comparisons on Physics-IQ Verified](https://arxiv.org/abs/2612.09119v1)**  
-  Authors: Raghav Kachroo  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09119v1.pdf)  
-  Keywords: evaluation, image-to-video, physics, physical, distillation, benchmark, i2v, layout  
-- **[EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation](https://arxiv.org/abs/2612.08581v1)**  
-  Authors: Dake Zhong, Choo Sin Wai, Jingye Zhang, Zhifang Liu, Siyao Xiao, Zirong Ding, Yuhong Zhang, Kangjie Chen, Dongbin Zhang, Guorui Song, Guocun Wang, Peng Jiao, Haoqian Wang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08581v1.pdf)  
-  Keywords: dit, denoising, video generation, physical, efficient  
+- **[SoPhy: Physically Plausible Video Generation via Self-Distillation](https://arxiv.org/abs/2612.17344v1)**  
+  Authors: Md Haider Zama, David Romero, Salman Khan, Ivan Laptev, Fabio Pizzati  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17344v1.pdf)  
+  Keywords: diffusion model, video diffusion, physical, video generation, distillation, frame interpolation, dit  
+- **[MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342v1)**  
+  Authors: Guangzhao He, Linyi Jin, Pratul P. Srinivasan, Hadar Averbuch-Elor, Wei-Chiu Ma, George Kopanas, Noah Snavely, Aleksander Holynski, Jonathan T. Barron, Philipp Henzler, Dor Verbin  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17342v1.pdf)  
+  Keywords: benchmark, physical  
+- **[Agentic Video Motion Editing with Point Tracks](https://arxiv.org/abs/2612.17336v1)**  
+  Authors: Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng, Yao-Chih Lee, Jia-Bin Huang, Yu-Lun Liu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17336v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://agentic-video-motion-editing.github.io)  
+  Keywords: physical, video generation, video-to-video, text-driven video, dit  
+- **[DONK: Multiplayer World Models with Generative World State](https://arxiv.org/abs/2612.17162v1)**  
+  Authors: Guian Fang, Dongyue Lu, Shengju Qian, Xin Wang, Mike Zheng Shou  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17162v1.pdf)  
+  Keywords: multi-view video, physical, dynamics, video generation, world model, distillation, dit  
+- **[Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences](https://arxiv.org/abs/2612.16259v1)**  
+  Authors: Haoyuan Xia, Hui Li, Chunyu Li, Chaoyang Zhang, Hongyan Xiang, Baoyou Chen, Dong Liu, Siyu Zhu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16259v1.pdf) | [![GitHub](https://img.shields.io/github/stars/fudan-generative-vision/EmoPref?style=social)](https://github.com/fudan-generative-vision/EmoPref)  
+  Keywords: evaluation, dynamics, video generation, dit  
+- **[Do Motion Representations Actually Capture Motion?](https://arxiv.org/abs/2612.16199v1)**  
+  Authors: Rajeev Goel, Utkarsh Nath, Utkrisht Nath, Shrinu Kushagra, Pavan K. Turaga, Tejaswi Gowda  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16199v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://freemotion-video.github.io)  
+  Keywords: identity, camera control, dynamics, trajectory  
+- **[Genius-Holo: Unified Robot Learning with Semantic World Prediction](https://arxiv.org/abs/2612.15208v2)**  
+  Authors: Jianyu Wang, Qian Ye, Xinlin Wang, Siran Xianyu, Zhen Wang, Lu Chen  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15208v2.pdf)  
+  Keywords: benchmark, physical, dynamics, video generation, simulation, dit  
+- **[RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing](https://arxiv.org/abs/2612.15158v1)**  
+  Authors: Taiquan Chen, Chunshi Wang, Yawei Luo  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15158v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://ubinaroy.tech/RePhase-Forcing)  
+  Keywords: identity, video diffusion, long video, layout, dynamics, video generation, autoregressive, dit, denoising  
+- **[Object Anchor:Scaling Instance-Centric Generative Video Rendering](https://arxiv.org/abs/2612.14777v1)**  
+  Authors: Liujia Ma, Yiming Hao, Jiewen Xiao, Yuantao Chen, Mutian Xu, Xiaoguang Han  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14777v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://genuxtech.com/research/object-anchor)  
+  Keywords: identity, evaluation, physical, video generation, i2v, motion control, dit  
+- **[Latent Motion Alignment for Video Diffusion](https://arxiv.org/abs/2612.14631v1)**  
+  Authors: Nick Stracke, Kolja Bauer, Björn Ommer  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14631v1.pdf)  
+  Keywords: video diffusion, dynamics, diffusion model  
 
 ### Surveys & Benchmarks
 
-*Showing the latest 50 out of 238 papers*
+*Showing the latest 50 out of 232 papers*
 
-- **[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](https://arxiv.org/abs/2612.11702v1)**  
-  Authors: Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11702v1.pdf)  
-  Keywords: dit, video diffusion, world model, interactive, multi-modal, benchmark  
-- **[Inference-Time Self-Aligned Drift for Few-Step Flow Matching](https://arxiv.org/abs/2612.11580v1)**  
-  Authors: Shigui Li, Jian Xu, Wei Chen, Junmei Yang, Fei Wang, Daiguo Zhou, Delu Zeng  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11580v1.pdf)  
-  Keywords: evaluation, dit, flow matching, video generation, temporal consistency, efficient  
-- **[VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416v1)**  
-  Authors: Tiancheng Zhao, Peng Liu, Yibo Ma, Chunxin Fang, Kyusong Lee  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11416v1.pdf)  
-  Keywords: benchmark, evaluation, physical  
-- **[VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures](https://arxiv.org/abs/2612.11319v1)**  
-  Authors: Yihan Su, Yuhao Quan, Xiaoyu Xiao, Haoran Zhang, Xubo Yang, Tao Huang, Wei Li  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11319v1.pdf)  
-  Keywords: simulation, evaluation, physical simulation, dit, video generation, world model, physical, physics-aware, benchmark, physics, dynamics  
-- **[Source Motion Forcing for Trajectory-Consistent Causal Video Generation](https://arxiv.org/abs/2612.10325v1)**  
-  Authors: Kai Wu, Lesi Wei, Xinji Tan, Shuning Jia, Jiabo Zhan, Hao Yu, Chun Yuan  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10325v1.pdf)  
-  Keywords: evaluation, dit, flow matching, video diffusion, denoising, video generation, world model, trajectory, distillation, streaming, autoregressive  
-- **[TianMu-Video: Advancing the Quality-Cost Pareto Frontier in E-Commerce Video Generation](https://arxiv.org/abs/2612.10308v1)**  
-  Authors: TianMu Team, Qi Wang, Hairui Peng, Junhan Liu, Mengze Wei, Libin Ma, Baokun Pan, Xing Gao  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10308v1.pdf)  
-  Keywords: video generation, evaluation, dit, distillation  
-- **[How Much of a Retrieval Gain Is Noise?](https://arxiv.org/abs/2612.10224v1)**  
-  Authors: Raghav Kachroo  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10224v1.pdf)  
+- **[MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342v1)**  
+  Authors: Guangzhao He, Linyi Jin, Pratul P. Srinivasan, Hadar Averbuch-Elor, Wei-Chiu Ma, George Kopanas, Noah Snavely, Aleksander Holynski, Jonathan T. Barron, Philipp Henzler, Dor Verbin  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17342v1.pdf)  
+  Keywords: benchmark, physical  
+- **[Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators](https://arxiv.org/abs/2612.17285v1)**  
+  Authors: Qianqi Yan, Jinru Han, Kaizhi Zheng, Yuhang Gan, Xin Eric Wang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17285v1.pdf)  
   Keywords: benchmark  
-- **[Evaluating Physics Evolution Ability of World Models: Benchmark, Criteria, and Rectification](https://arxiv.org/abs/2612.10183v1)**  
-  Authors: Liming Wan, Lisheng Wen, Lei Zhang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10183v1.pdf)  
-  Keywords: dit, video generation, world model, physical, benchmark, physics  
-- **[Learning to Intervene: Execution-Grounded Policies for Counterfactual Traffic Video Editing](https://arxiv.org/abs/2612.10094v1)**  
-  Authors: Yu Jiang, Xiangyu Li, Yunpeng Bai, Zhaomiao Guo, Qixing Huang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10094v1.pdf)  
-  Keywords: diffusion model, evaluation, dit, video diffusion, video synthesis, trajectory, video editing  
-- **[ViPFixer: View-Aware Video Diffusion with Anchored Photographic Memory for Repairing 3D Gaussian Splatting Renders](https://arxiv.org/abs/2612.09748v1)**  
-  Authors: Minh-Quan Viet Bui, Pablo Garrido, Juan Luis Gonzalez, Munchurl Kim  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09748v1.pdf)  
-  Keywords: video diffusion, benchmark, diffusion model  
+- **[DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071v1)**  
+  Authors: Tianyi Yang, Chenjin Wang, Zexuan Wen, Tiangang Luo, Tianle Chen, Zihan Zhou, Jun Gao, Wenzheng Chen  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17071v1.pdf)  
+  Keywords: benchmark, multi-view video, evaluation, layout, video generation, world model, controllable, simulation, interactive  
+- **[Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision](https://arxiv.org/abs/2612.16999v1)**  
+  Authors: Ahmed Bourouis, Savas Ozkan, Alaa Eddine Mazouz, Andrea Maracani, Van-Tam Nguyen, Mete Ozay  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16999v1.pdf)  
+  Keywords: benchmark, video diffusion, evaluation, diffusion transformer, novel view, efficient, dit  
+- **[Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera](https://arxiv.org/abs/2612.16863v1)**  
+  Authors: Ahmed Bourouis, Savas Ozkan, Sinan Mutlu, Yi-Zhe Song, Mete Ozay  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16863v1.pdf)  
+  Keywords: benchmark, video diffusion, diffusion transformer, trajectory, camera control, video generation, image-to-video, dit, diffusion model  
+- **[Casual Exo2Ego: From Third-Person Recordings to First-Person Videos](https://arxiv.org/abs/2612.16424v1)**  
+  Authors: Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16424v1.pdf)  
+  Keywords: human motion, evaluation, dit  
+- **[Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences](https://arxiv.org/abs/2612.16259v1)**  
+  Authors: Haoyuan Xia, Hui Li, Chunyu Li, Chaoyang Zhang, Hongyan Xiang, Baoyou Chen, Dong Liu, Siyu Zhu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16259v1.pdf) | [![GitHub](https://img.shields.io/github/stars/fudan-generative-vision/EmoPref?style=social)](https://github.com/fudan-generative-vision/EmoPref)  
+  Keywords: evaluation, dynamics, video generation, dit  
+- **[AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model](https://arxiv.org/abs/2612.16135v1)**  
+  Authors: Sichen Zhu, Leslie Famularo, Andrea Fanelli  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16135v1.pdf)  
+  Keywords: music video, evaluation, sound, distillation  
+- **[Motion Tubes: Spatiotemporal Control for Steering Speech-driven Human Video](https://arxiv.org/abs/2612.15258v1)**  
+  Authors: Yifang Pan, Rishabh Dabral, Karan Singh, Christian Theobalt  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15258v1.pdf)  
+  Keywords: speech-driven, evaluation, trajectory, dit  
+- **[Genius-Holo: Unified Robot Learning with Semantic World Prediction](https://arxiv.org/abs/2612.15208v2)**  
+  Authors: Jianyu Wang, Qian Ye, Xinlin Wang, Siran Xianyu, Zhen Wang, Lu Chen  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15208v2.pdf)  
+  Keywords: benchmark, physical, dynamics, video generation, simulation, dit  
 
 ### Text-to-Video Generation
 
+- **[Agentic Video Motion Editing with Point Tracks](https://arxiv.org/abs/2612.17336v1)**  
+  Authors: Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng, Yao-Chih Lee, Jia-Bin Huang, Yu-Lun Liu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17336v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://agentic-video-motion-editing.github.io)  
+  Keywords: physical, video generation, video-to-video, text-driven video, dit  
+- **[WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors](https://arxiv.org/abs/2612.16406v1)**  
+  Authors: Zeyi Zheng, Xinyang Li, Peng Wang, Yan-Pei Cao, Ran Yi  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16406v1.pdf)  
+  Keywords: diffusion model, video diffusion, distillation, i2v, dit, t2v  
+- **[Exposing the Provenance-as-Falsity Shortcut in Fake News Video Detection via Claim-Preserving T2V Regeneration](https://arxiv.org/abs/2612.14816v1)**  
+  Authors: Yifeng Luo, Dacheng Wen, Yingnan Cong, Liang Lan, Yupeng Li  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14816v1.pdf)  
+  Keywords: benchmark, dit, text-to-video, t2v  
+- **[Rig Attention: Training-Free Multi-Camera Video Generation](https://arxiv.org/abs/2612.14551v1)**  
+  Authors: Or Greenberg, Michael Green, Eran Kishon, Dan Levi, Dani Lischinski  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14551v1.pdf)  
+  Keywords: diffusion model, video diffusion, text-to-video, video generation, dit  
+- **[Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3](https://arxiv.org/abs/2612.13358v1)**  
+  Authors: Zhonghao Dai, Yunfeng Wu, Songhua Liu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13358v1.pdf)  
+  Keywords: diffusion transformer, text-to-video, video editing, layout, video generation, streaming, video-to-video, image-to-video, dit, denoising  
+- **[Evaluating and Optimizing Scene Constraints in Video Generation](https://arxiv.org/abs/2612.13012v1)**  
+  Authors: Wenhao Che, Bolun Chu, Haolang Lu, Guoshun Nan, Junning Liu, Yuanlong Yu, Jialin Zhuang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13012v1.pdf)  
+  Keywords: identity, benchmark, evaluation, text-to-video, dynamics, video generation, dit  
 - **[LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](https://arxiv.org/abs/2612.11071v1)**  
   Authors: Xiaofeng Mao, Peijia Lin, Shaohao Rui, Yibo Zhang, Ruiyu Yan, Weijie Ma  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11071v1.pdf)  
-  Keywords: diffusion model, diffusion transformer, dit, film, distillation, interactive, long-form, t2v, streaming  
+  Keywords: diffusion model, diffusion transformer, long-form, streaming, film, distillation, interactive, dit, t2v  
 - **[Noise Forcing: Noise-Aware Teacher Supervision for Few-Step Visual Generation](https://arxiv.org/abs/2612.10879v1)**  
   Authors: Yijing Cui, Conglang Zhang, Zihao Yang, Zhanpeng Ouyang, Zhiyu Shen, Kaicheng Zhang, Yanqi Bao, Weiqiang Ren, Qian Zhang, Zhen Dong, Zhengqing Chen, Bin Wang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10879v1.pdf)  
-  Keywords: efficient, text-to-video, video generation, distillation  
+  Keywords: efficient, video generation, text-to-video, distillation  
 - **[Temporally Rotated Contrast Guidance for Text-to-Video Diffusion Models](https://arxiv.org/abs/2612.10182v1)**  
   Authors: Dongze Wu, Litong Liu, Hongyu Xue, Jing Qi, Xuanzhou Chen  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10182v1.pdf)  
-  Keywords: diffusion model, dit, video diffusion, denoising, temporal consistency, text-to-video  
+  Keywords: diffusion model, video diffusion, text-to-video, temporal consistency, dit, denoising  
 - **[TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets](https://arxiv.org/abs/2612.09221v1)**  
   Authors: Hossein Entezari Zarch, Lingyi Liu, Binh Tang, Baolin Li, Shaojing Li, Murali Annavaram  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09221v1.pdf)  
-  Keywords: diffusion transformer, evaluation, dit, video diffusion, image-to-video, video generation, long video, text-to-video  
-- **[CultureLens: Steerable Human-AI Video Storytelling with Cultural Transcreation Strategies](https://arxiv.org/abs/2612.08975v1)**  
-  Authors: Xiangze Meng, Hua Xuan Qin, Rui Yu, Xinyue Wang, Anyi Rao, Pan Hui  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08975v1.pdf)  
-  Keywords: interactive, text-to-video, video generation, creative  
-- **[Beyond Pixels: Grounding Video World Models with State-Centric Information](https://arxiv.org/abs/2612.07837v1)**  
-  Authors: Alyx Liao, Vaclav Volhejn, Amelie Royer  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07837v1.pdf)  
-  Keywords: autonomous driving, simulation, world model, interactive, physics, robotics, text-to-video  
-- **[AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://arxiv.org/abs/2612.05524v1)**  
-  Authors: Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, Jingyu Xin, Yuxin Jiang, Guanqi Zhan, Liming Lu, Junyu Chen, Wenhang Ge, Qi Mao, Yixuan Ye, Dongyue Lu, Junchao Huang, Mike Zheng Shou, Song Han, Han Cai  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05524v1.pdf)  
-  Keywords: diffusion model, video diffusion, world model, trajectory, distillation, streaming, dynamics, text-to-video, autoregressive  
-- **[CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion](https://arxiv.org/abs/2612.05037v1)**  
-  Authors: Houze Zhu, Yuan Zhang, Tao Huang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05037v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://atsusawa.github.io/CoLE)  
-  Keywords: dit, video diffusion, denoising, trajectory, t2v, acceleration, i2v  
-- **[What to Cache for Consistent Autoregressive Video Generation](https://arxiv.org/abs/2612.04959v1)**  
-  Authors: Yishan Huang, Xiaoxi Liang, Haonan An, Jiasheng Zhang, Renlong Chen  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04959v1.pdf)  
-  Keywords: evaluation, image-to-video, video generation, text-to-video, autoregressive  
-- **[The Inactivity Shortcut: Improving Physics Rewards and Metrics in Inference-Time Scaling for Video Generation](https://arxiv.org/abs/2612.04640v1)**  
-  Authors: Hebao Zhu, Xun Lyu, Pu Ren, Dongxia Wu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04640v1.pdf)  
-  Keywords: evaluation, dit, video generation, physical, physics, text-to-video  
+  Keywords: video diffusion, long video, evaluation, diffusion transformer, text-to-video, video generation, image-to-video, dit  
 
 ### Video Editing
 
+- **[Agentic Video Motion Editing with Point Tracks](https://arxiv.org/abs/2612.17336v1)**  
+  Authors: Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng, Yao-Chih Lee, Jia-Bin Huang, Yu-Lun Liu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17336v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://agentic-video-motion-editing.github.io)  
+  Keywords: physical, video generation, video-to-video, text-driven video, dit  
+- **[Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance](https://arxiv.org/abs/2612.16177v1)**  
+  Authors: Edoardo Fazzari, Nicola Messina, Alberto Vignola, Luca Morgantini, Fabrizio Falchi, Simone Crivellaro, Cesare Stefanini  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16177v1.pdf)  
+  Keywords: video-to-video, medical, efficient, education  
+- **[Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3](https://arxiv.org/abs/2612.13358v1)**  
+  Authors: Zhonghao Dai, Yunfeng Wu, Songhua Liu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13358v1.pdf)  
+  Keywords: diffusion transformer, text-to-video, video editing, layout, video generation, streaming, video-to-video, image-to-video, dit, denoising  
+- **[TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation](https://arxiv.org/abs/2612.13194v1)**  
+  Authors: Wangze Xu, Yifan Zhan, Yifei Liu, Junfeng Lyu, Xingye Hu, Imari Sato, Zhihang Zhong  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13194v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://visionary-laboratory.github.io/TokenBrush)  
+  Keywords: identity, video editing, style, avatar, film, dit  
 - **[ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies](https://arxiv.org/abs/2612.10888v1)**  
   Authors: Yuanhong Zheng  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10888v1.pdf)  
-  Keywords: video editing, physical, dit  
+  Keywords: physical, video editing, dit  
 - **[Learning to Intervene: Execution-Grounded Policies for Counterfactual Traffic Video Editing](https://arxiv.org/abs/2612.10094v1)**  
   Authors: Yu Jiang, Xiangyu Li, Yunpeng Bai, Zhaomiao Guo, Qixing Huang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10094v1.pdf)  
-  Keywords: diffusion model, evaluation, dit, video diffusion, video synthesis, trajectory, video editing  
+  Keywords: video diffusion, evaluation, video editing, trajectory, video synthesis, dit, diffusion model  
 - **[CamPrompt: Camera-Controlled Video-to-Video Generation from Text Prompt](https://arxiv.org/abs/2612.09374v1)**  
   Authors: Xinhao Liu, Kan Chen, Yuan Zhong, Pengchong Jin, Yan Xu, Zhuoyuan Chen, Ting Yu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09374v1.pdf)  
-  Keywords: dit, video generation, camera control, trajectory, video-to-video  
+  Keywords: trajectory, camera control, video generation, video-to-video, dit  
 - **[AVANT: Agentic Audio-Video Editing with Attention Control](https://arxiv.org/abs/2612.08199v1)**  
   Authors: Wen Zhang, Jiacong Xu, Dingqiang Ye, Vishal M. Patel  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08199v1.pdf)  
-  Keywords: evaluation, dit, denoising, video generation, controllable, benchmark, video editing  
+  Keywords: benchmark, evaluation, video editing, video generation, controllable, dit, denoising  
 - **[Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing](https://arxiv.org/abs/2612.06310v1)**  
   Authors: Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06310v1.pdf)  
-  Keywords: dit, video editing, denoising, video generation, efficient, acceleration  
+  Keywords: video editing, video generation, efficient, acceleration, dit, denoising  
 - **[MoBack: End-to-End Video Background Replacement with Versatile Guidance](https://arxiv.org/abs/2612.03507v1)**  
   Authors: Dingbao Shao, Bojun Xiong, Shuai Huang, Jiawei Lu, Jun Liang, Ying Tai, Yunlong Feng, Zili Yi, Jing Li  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03507v1.pdf)  
-  Keywords: diffusion transformer, evaluation, dit, film, video diffusion, multi-modal, benchmark, video editing, text-to-video  
-- **[Anchor the Man, Move the Camera](https://arxiv.org/abs/2611.41760v1)**  
-  Authors: Yuntian Ke, Weijie Lyu, Shuo Chen, Zhixin Shu, Ming-Hsuan Yang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.41760v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://kytttt.github.io/AnchorMan)  
-  Keywords: motion control, dit, video generation, video-to-video, camera control, trajectory, benchmark  
-- **[Decoupled Adaptation, Joint Alteration: Instruction-Guided Audio-Video Editing Made Simple](https://arxiv.org/abs/2611.41728v1)**  
-  Authors: Yujia Hu, Songhua Liu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.41728v1.pdf) | [![GitHub](https://img.shields.io/github/stars/YujiaHu1109/DAJA?style=social)](https://github.com/YujiaHu1109/DAJA)  
-  Keywords: video editing, video generation, dit, sound  
-- **[AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing](https://arxiv.org/abs/2611.41298v1)**  
-  Authors: Zhenghan Chen, Zekai Shao, Leting Cheng, Xin Lin, Siming Chen  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.41298v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://avcodeedit.github.io)  
-  Keywords: evaluation, dit, video generation, benchmark, video editing  
-- **[VMEdit: Zero-Shot Video Motion Editing via Proxy-to-Real Transfer](https://arxiv.org/abs/2611.40463v1)**  
-  Authors: Ziyang Song, Ran Zhang, Jinxu Xiang, Alan Zhao  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.40463v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://szy-young.github.io/vmedit)  
-  Keywords: video editing, video generation, dit  
+  Keywords: benchmark, video diffusion, evaluation, diffusion transformer, text-to-video, video editing, multi-modal, film, dit  
 
 ### Video Inpainting & Completion
 
 - **[PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos](https://arxiv.org/abs/2612.04049v1)**  
   Authors: Changjing Liu, Yiming Huang, Beilei Cui, Liangjing Shao, Animesh Garg, Hongliang Ren  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04049v1.pdf)  
-  Keywords: simulation, dit, video generation, video prediction, world model, temporal consistency, benchmark, dynamics  
+  Keywords: benchmark, video prediction, simulation, dynamics, video generation, world model, temporal consistency, dit  
 - **[LeanWAM: Lean Imagination for Efficient World Action Model Training](https://arxiv.org/abs/2612.02077v1)**  
   Authors: Ruonan Yu, Junyi Hu, Zigeng Chen, Zhenxiong Tan, Heshuai Li, Weihao Yu, Songhua Liu, Xinchao Wang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.02077v1.pdf)  
-  Keywords: efficient, video generation, video prediction, dynamics  
-- **[Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models](https://arxiv.org/abs/2611.34288v1)**  
+  Keywords: efficient, dynamics, video generation, video prediction  
+- **[Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models](https://arxiv.org/abs/2611.34288v2)**  
   Authors: Guangyu Liu, Hanzhang Wang, Huijia Zhang, Hanbei Zhan, Linjie Hu, Bin Xiao, Xuan Zhou, Dong Zhang, Hanwei Liu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.34288v1.pdf)  
-  Keywords: dit, world model, video generation, video prediction, physical  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.34288v2.pdf)  
+  Keywords: video prediction, physical, video generation, world model, dit  
 - **[DeltaRAE: Derivative Tokenization for Long Video Generation](https://arxiv.org/abs/2611.33886v1)**  
   Authors: Mingzhuo Yu, Shengcao Cao, Chengzhi Mao, Yong Cheng, Di Jiang, Lijun Yu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.33886v1.pdf)  
-  Keywords: diffusion transformer, video generation, video prediction, latent video, long video  
+  Keywords: long video, latent video, video prediction, diffusion transformer, video generation  
 - **[DriftWAM: Faster World-Action Models via Action-Aware Video Drifting](https://arxiv.org/abs/2611.33797v2)**  
   Authors: Minyang Li, Siyu Xu, Yunke Wang, Ying-Cong Chen, Chang Xu, Daochang Liu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.33797v2.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://minyangli.github.io/driftwam-project-page)  
-  Keywords: evaluation, denoising, video generation, video prediction, trajectory, distillation, benchmark, efficient  
+  Keywords: benchmark, evaluation, trajectory, video prediction, video generation, efficient, distillation, denoising  
 - **[G0.7: Scaling Up a Fast World Action Model with Long Context](https://arxiv.org/abs/2611.31822v2)**  
   Authors: Tianyuan Yuan, Baijun Ye, Shicheng Cao, Xing Nie, Xiaopeng Yu, Ke Dong, Zijie Zhao, Shenling Qiu, Yizhao Xu, Feiyang Xue, Haonan Liu, Haoyu Zhang, Haobo Jia, Zheng Liu, Bowen Zhang, Haodong Yang, Anqi Yang, Jiahui Niu, Yue Sun, Tailai Cheng, Jianpeng Yu, Yang Wen, Longhao Wei, Zibin Dong, Shiduo Zhang, Yicheng Liu, Hang Zhao  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.31822v2.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://www.galaxea-ai.com/model-g07.html)  
-  Keywords: simulation, dit, video prediction, physical, benchmark  
+  Keywords: benchmark, video prediction, physical, simulation, dit  
 - **[Wrist-Camera Video Diffusion as Generalizable Robot Policies](https://arxiv.org/abs/2611.31079v1)**  
   Authors: Jingyuan Liu, Yongwei Chen, Yishan Yang, Zexin He, Xingang Pan, Zhi Hou  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.31079v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://wrist-video-policy.github.io)  
@@ -658,93 +658,93 @@ A curated list of latest research papers, projects and resources related to Vide
 
 ### Video Super-Resolution & Enhancement
 
-*Showing the latest 50 out of 86 papers*
+*Showing the latest 50 out of 79 papers*
 
+- **[SoPhy: Physically Plausible Video Generation via Self-Distillation](https://arxiv.org/abs/2612.17344v1)**  
+  Authors: Md Haider Zama, David Romero, Salman Khan, Ivan Laptev, Fabio Pizzati  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17344v1.pdf)  
+  Keywords: diffusion model, video diffusion, physical, video generation, distillation, frame interpolation, dit  
+- **[RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing](https://arxiv.org/abs/2612.15158v1)**  
+  Authors: Taiquan Chen, Chunshi Wang, Yawei Luo  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15158v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://ubinaroy.tech/RePhase-Forcing)  
+  Keywords: identity, video diffusion, long video, layout, dynamics, video generation, autoregressive, dit, denoising  
+- **[From Local Scores to Local Laws: Limits and Guarantees of Temporal Locality in Video Diffusion](https://arxiv.org/abs/2612.14941v1)**  
+  Authors: Junwei Su, Xingyu Xia, Shan Wu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14941v1.pdf)  
+  Keywords: video diffusion, denoising, dit, autoregressive  
+- **[Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3](https://arxiv.org/abs/2612.13358v1)**  
+  Authors: Zhonghao Dai, Yunfeng Wu, Songhua Liu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13358v1.pdf)  
+  Keywords: diffusion transformer, text-to-video, video editing, layout, video generation, streaming, video-to-video, image-to-video, dit, denoising  
+- **[JanusWorld: Your World Generator is Also a World Memorizer](https://arxiv.org/abs/2612.13205v1)**  
+  Authors: Zhengxuan Wei, Hanzhuo Huang, Xinghui Li, Xu Guo, Xunzhi Xiang, Shengbin Guo, Shaofeng Zhang, Qi Fan  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13205v1.pdf)  
+  Keywords: video diffusion, diffusion transformer, denoising, world model, dit  
+- **[Trajectory-Aware Precision Scheduling for FP4 Attention in Video Diffusion Transformers](https://arxiv.org/abs/2612.13017v1)**  
+  Authors: Jingru Li, Zhi Chen  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13017v1.pdf)  
+  Keywords: video diffusion, trajectory, diffusion transformer, denoising, dit  
+- **[StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation](https://arxiv.org/abs/2612.12344v1)**  
+  Authors: Qirui Chen, Lunjie Zhu, Yumeng Zhang, Jun Zhang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.12344v1.pdf)  
+  Keywords: benchmark, video diffusion, diffusion transformer, video generation, acceleration, dit, denoising  
+- **[Plan2Stream: Real-Time Long Audio-Video Generation with Continuous Planning](https://arxiv.org/abs/2612.12018v1)**  
+  Authors: Lin Zhao, Xinru Jiang, Zhengang Li, Hyeonho Jeong, Hongwu Peng, Haoran You, Ohiremen Dibua, Yan Kang, Xue Lin, Yifan Gong  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.12018v1.pdf)  
+  Keywords: layout, video generation, streaming, dit, denoising  
 - **[Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation](https://arxiv.org/abs/2612.11706v1)**  
   Authors: Zixiang Zhao, Yanfei Gong, Hyojun Go, Ping Liu, Konrad Schindler  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11706v1.pdf)  
-  Keywords: denoising, world model, video generation, physical, trajectory, efficient, physics, dynamics  
+  Keywords: trajectory, physical, dynamics, video generation, physics, world model, efficient, denoising  
 - **[Coarse-to-Sparse Diffusion for Efficient Image and Video Generation](https://arxiv.org/abs/2612.10446v1)**  
   Authors: Howard Xiao, Weiwei Wu, Gordon Wetzstein  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10446v1.pdf)  
-  Keywords: diffusion model, diffusion transformer, denoising, video generation, distillation, efficient  
-- **[Source Motion Forcing for Trajectory-Consistent Causal Video Generation](https://arxiv.org/abs/2612.10325v1)**  
-  Authors: Kai Wu, Lesi Wei, Xinji Tan, Shuning Jia, Jiabo Zhan, Hao Yu, Chun Yuan  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10325v1.pdf)  
-  Keywords: evaluation, dit, flow matching, video diffusion, denoising, video generation, world model, trajectory, distillation, streaming, autoregressive  
-- **[Temporally Rotated Contrast Guidance for Text-to-Video Diffusion Models](https://arxiv.org/abs/2612.10182v1)**  
-  Authors: Dongze Wu, Litong Liu, Hongyu Xue, Jing Qi, Xuanzhou Chen  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10182v1.pdf)  
-  Keywords: diffusion model, dit, video diffusion, denoising, temporal consistency, text-to-video  
-- **[JELLO: Learning to Loop Diffusion Transformers for Reward Alignment](https://arxiv.org/abs/2612.09015v1)**  
-  Authors: Leo Zhu, Abhinav Shrivastava, Anirud Aggarwal  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09015v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://jello-diffusion.github.io)  
-  Keywords: diffusion transformer, denoising, video generation, dit  
-- **[GlanceAttn: Glance-Compensated Sparse Attention for Fast and Accurate Video Diffusion](https://arxiv.org/abs/2612.08952v1)**  
-  Authors: Enhuai Liu, Yunke Wang, Chuyang Zhou, Yutong Wang, Chang Xu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08952v1.pdf)  
-  Keywords: video diffusion, denoising, dit, diffusion transformer  
-- **[EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation](https://arxiv.org/abs/2612.08581v1)**  
-  Authors: Dake Zhong, Choo Sin Wai, Jingye Zhang, Zhifang Liu, Siyao Xiao, Zirong Ding, Yuhong Zhang, Kangjie Chen, Dongbin Zhang, Guorui Song, Guocun Wang, Peng Jiao, Haoqian Wang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08581v1.pdf)  
-  Keywords: dit, denoising, video generation, physical, efficient  
-- **[AVANT: Agentic Audio-Video Editing with Attention Control](https://arxiv.org/abs/2612.08199v1)**  
-  Authors: Wen Zhang, Jiacong Xu, Dingqiang Ye, Vishal M. Patel  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08199v1.pdf)  
-  Keywords: evaluation, dit, denoising, video generation, controllable, benchmark, video editing  
-- **[Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941v1)**  
-  Authors: Dongwon Kim, Yeho Gwon, Gawon Seo, Ying Wang, Gaoyue Zhou, Jeany Son, Suha Kwak  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07941v1.pdf)  
-  Keywords: architecture, dynamics, denoising, world model  
-- **[OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry](https://arxiv.org/abs/2612.06925v1)**  
-  Authors: Jiayi Wu, Zhimin Chen, Rui Zhao, Florian Schiffers, Xinjie Li, Zhenyu Liao, Yezhou Yang, Vimal Bhat  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06925v1.pdf)  
-  Keywords: diffusion model, video diffusion, denoising, camera control, video generation, video synthesis, identity  
+  Keywords: diffusion model, diffusion transformer, video generation, efficient, distillation, denoising  
 
 ### World Models & Simulation
 
-*Showing the latest 50 out of 137 papers*
+*Showing the latest 50 out of 141 papers*
 
-- **[Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation](https://arxiv.org/abs/2612.11706v1)**  
-  Authors: Zixiang Zhao, Yanfei Gong, Hyojun Go, Ping Liu, Konrad Schindler  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11706v1.pdf)  
-  Keywords: denoising, world model, video generation, physical, trajectory, efficient, physics, dynamics  
-- **[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](https://arxiv.org/abs/2612.11702v1)**  
-  Authors: Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11702v1.pdf)  
-  Keywords: dit, video diffusion, world model, interactive, multi-modal, benchmark  
-- **[UniWAVE: Unifying World as Video for Embodied Intelligence](https://arxiv.org/abs/2612.11656v1)**  
-  Authors: Yikun Miao, Hongrui Yin, Zhiming Liu, Teng Xi, Xiaoyi Pang, Quanxin Shou, Ziyu Wang, Bohai Gu, Haodong Wang, Guoxin Zhang, Pengfei Wan, Song Guo  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11656v1.pdf)  
-  Keywords: multi-view video, action-conditioned, dit, world model, video generation, architecture, physical, efficient, dynamics  
-- **[VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures](https://arxiv.org/abs/2612.11319v1)**  
-  Authors: Yihan Su, Yuhao Quan, Xiaoyu Xiao, Haoran Zhang, Xubo Yang, Tao Huang, Wei Li  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11319v1.pdf)  
-  Keywords: simulation, evaluation, physical simulation, dit, video generation, world model, physical, physics-aware, benchmark, physics, dynamics  
-- **[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222v1)**  
-  Authors: Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11222v1.pdf)  
-  Keywords: world model, simulation, video generation, dit  
-- **[LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](https://arxiv.org/abs/2612.11071v1)**  
-  Authors: Xiaofeng Mao, Peijia Lin, Shaohao Rui, Yibo Zhang, Ruiyu Yan, Weijie Ma  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.11071v1.pdf)  
-  Keywords: diffusion model, diffusion transformer, dit, film, distillation, interactive, long-form, t2v, streaming  
-- **[Source Motion Forcing for Trajectory-Consistent Causal Video Generation](https://arxiv.org/abs/2612.10325v1)**  
-  Authors: Kai Wu, Lesi Wei, Xinji Tan, Shuning Jia, Jiabo Zhan, Hao Yu, Chun Yuan  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10325v1.pdf)  
-  Keywords: evaluation, dit, flow matching, video diffusion, denoising, video generation, world model, trajectory, distillation, streaming, autoregressive  
-- **[Evaluating Physics Evolution Ability of World Models: Benchmark, Criteria, and Rectification](https://arxiv.org/abs/2612.10183v1)**  
-  Authors: Liming Wan, Lisheng Wen, Lei Zhang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.10183v1.pdf)  
-  Keywords: dit, video generation, world model, physical, benchmark, physics  
-- **[Upshot: Measuring and Repairing Action Consequences in Game World Models](https://arxiv.org/abs/2612.09260v1)**  
-  Authors: Xi He, Feiyu Du, Yapeng Tian  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.09260v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://xh-xihe.github.io/upshot)  
-  Keywords: diffusion model, video diffusion, world model, latent video, autoregressive  
-- **[CultureLens: Steerable Human-AI Video Storytelling with Cultural Transcreation Strategies](https://arxiv.org/abs/2612.08975v1)**  
-  Authors: Xiangze Meng, Hua Xuan Qin, Rui Yu, Xinyue Wang, Anyi Rao, Pan Hui  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.08975v1.pdf)  
-  Keywords: interactive, text-to-video, video generation, creative  
+- **[DONK: Multiplayer World Models with Generative World State](https://arxiv.org/abs/2612.17162v1)**  
+  Authors: Guian Fang, Dongyue Lu, Shengju Qian, Xin Wang, Mike Zheng Shou  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17162v1.pdf)  
+  Keywords: multi-view video, physical, dynamics, video generation, world model, distillation, dit  
+- **[Boosting Driving World Models with LiDAR Supervision](https://arxiv.org/abs/2612.17126v1)**  
+  Authors: Stéphane Eilles-Chan Way, Nicolas Sereyjol-Garros, Renaud Marlet, Nermin Samet, Victor Besnier  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17126v1.pdf) | [![GitHub](https://img.shields.io/github/stars/stephecw/JoLI?style=social)](https://github.com/stephecw/JoLI)  
+  Keywords: trajectory, video generation, world model, autonomous driving, architecture, dit  
+- **[DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071v1)**  
+  Authors: Tianyi Yang, Chenjin Wang, Zexuan Wen, Tiangang Luo, Tianle Chen, Zihan Zhou, Jun Gao, Wenzheng Chen  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.17071v1.pdf)  
+  Keywords: benchmark, multi-view video, evaluation, layout, video generation, world model, controllable, simulation, interactive  
+- **[PersistentMem: Continual 3D Memory for Long-Horizon Video World Models](https://arxiv.org/abs/2612.16990v1)**  
+  Authors: Jiaxing Yu, Dongyang Ren, Yishuo Xu, Xiaoyu Zhan, Dongjie Fu, Xiaohong Zhang, Yuanqi Li, Jie Guo, Yanwen Guo  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16990v1.pdf)  
+  Keywords: world model, interactive, video generation, dit  
+- **[CultureSim: Diverse Cultural Visual Generation via Perspective Simulation](https://arxiv.org/abs/2612.16032v1)**  
+  Authors: Tianci Wu, Xiaolin Chen, Jinxin Guo, Han Liu, Yinwei Wei, Huaiwen Zhang, Mong-Li Lee, Wynne Hsu  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.16032v1.pdf)  
+  Keywords: simulation, video generation, dit  
+- **[Self-Supervised Camera-Controllable World Models with Latent Transform Attention](https://arxiv.org/abs/2612.15909v1)**  
+  Authors: Youngjoon Jeong, Hyunwoo Ryu, Jinwoo Kim, Thomas W. Mitchel, Floor Eijkelboom, Gihoon Kim, Takeru Miyato, Vincent Sitzmann, Taesup Kim  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15909v1.pdf)  
+  Keywords: diffusion model, video diffusion, sound, novel view, world model, controllable, dit  
+- **[Genius-Holo: Unified Robot Learning with Semantic World Prediction](https://arxiv.org/abs/2612.15208v2)**  
+  Authors: Jianyu Wang, Qian Ye, Xinlin Wang, Siran Xianyu, Zhen Wang, Lu Chen  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15208v2.pdf)  
+  Keywords: benchmark, physical, dynamics, video generation, simulation, dit  
+- **[Reference Forcing: Multi-Round Interactive Streaming Video Generation with Visual References](https://arxiv.org/abs/2612.15059v1)**  
+  Authors: Minghao Yang, Zechen Bai, Hao Jiang, Guorui Song, Kangjie Chen, Dake Zhong, Luyuan Zhang, Feice Huang, Zihan Gao, Guoxin Zhang, Alex Jinpeng Wang, Haoqian Wang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.15059v1.pdf)  
+  Keywords: identity, benchmark, video generation, streaming, interactive, dit  
+- **[RobotDLSS: Sim-to-Real Rendering from Reference Images](https://arxiv.org/abs/2612.14021v1)**  
+  Authors: Xinyu Zhang, Tobias Jülg, Naman Shah, Max Argus, Jason Lee, Winson Han, Sumeet Batra, Rohun Tripathi, Jiafei Duan, Dieter Fox  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.14021v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://allenai.github.io/RobotDLSS)  
+  Keywords: robotics, simulation, evaluation, dit  
+- **[Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models](https://arxiv.org/abs/2612.13701v1)**  
+  Authors: Byungjun Kim, Hyunsoo Cha, Shengze Wang, Alex Trevithick, Shalini De Mello, Hanbyul Joo  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.13701v1.pdf)  
+  Keywords: evaluation, video generation, world model, body motion, dit  
 
 
 
